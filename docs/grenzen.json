@@ -1,0 +1,218 @@
+{
+  "titel": "Planetare Grenzen 2026",
+  "untertitel": "Neun Grenzen unseres Planeten – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026",
+  "stand": "2026-12-06",
+  "quelle": {
+    "text": "Caesar, L., Sakschewski, B. et al. (2026): Planetary Health Check 2026. A Scientific Assessment of the State of Our Planet. Planetary Boundaries Science Lab, Potsdam-Institut für Klimafolgenforschung (PIK).",
+    "doi": "10.48485/pik.2026.25",
+    "lizenz": "CC BY 4.0",
+    "hinweis": "„S. …“ = Seite im Bericht. Handlungsoptionen nur, soweit der PHC sie nennt."
+  },
+  "status_legende": {
+    "sicher": "im sicheren Bereich",
+    "ueberschritten": "überschritten (Zone zunehmenden Risikos)",
+    "stark": "stark überschritten (Hochrisikozone)",
+    "regional": "global sicher, regional überschritten"
+  },
+  "auf_einen_blick": [
+    {"titel": "7 von 9 Grenzen sind überschritten", "text": "Bei allen sieben verschlechtert sich der Trend.", "seiten": "S. 7, 9"},
+    {"titel": "Eine Maßnahme – mehrere Grenzen", "text": "Der Ausstieg aus fossilen Brennstoffen entlastet Klima (1), Ozean (6) und Luft (7); umgestaltete Ernährungssysteme helfen bei Land (3), Süßwasser (4) sowie Stickstoff und Phosphor (5).", "seiten": "S. 29–30"},
+    {"titel": "Es geht!", "text": "Die Ozonschicht zeigt, dass sich Grenzüberschreitungen umkehren lassen.", "seiten": "S. 103"}
+  ],
+  "massnahmen": [
+    {"id": "fossil", "name": "Ausstieg aus fossilen Brennstoffen", "grenzen": [1, 6, 7], "seiten": "S. 29–30"},
+    {"id": "ernaehrung", "name": "Ernährungssysteme umgestalten", "grenzen": [3, 4, 5], "seiten": "S. 29–30"},
+    {"id": "oekosysteme", "name": "Ökosysteme schützen und wiederherstellen", "grenzen": [2, 3], "seiten": "S. 29, 68, 103"}
+  ],
+  "grenzen": [
+    {
+      "nr": 1, "id": "klimawandel", "name": "Klimawandel", "name_en": "Climate Change",
+      "status": "stark", "trend": "verschlechtert sich",
+      "worum": "Der Mensch stört den Energiehaushalt der Erde – vor allem durch Treibhausgase aus fossilen Brennstoffen und Landnutzung. Die Erwärmung hat sich beschleunigt: 2016–2025 etwa 0,30 °C pro Jahrzehnt.",
+      "worum_seiten": "S. 7, 14",
+      "kontrollgroesse": "CO₂-Konzentration", "richtung": "höher = schlechter",
+      "aktuell": "426 ppm", "grenzwert": "350 ppm", "hochrisiko": "450 ppm",
+      "skala": {"punkte": [280, 350, 450, 520], "aktuell": [426, 426]},
+      "zusatz": "Strahlungsantrieb: +3,10 W/m² → schon Hochrisikozone (ab +1,5)",
+      "zahlen_seiten": "S. 55–57, 107",
+      "folgen": ["Hitzewellen, Dürren, Überschwemmungen, Stürme", "Eisschmelze, steigender Meeresspiegel", "Kipppunkte werden wahrscheinlicher"],
+      "folgen_seiten": "S. 7–8, 55",
+      "handlung": ["Pariser Abkommen: zurück unter 1,5 °C", "Ausstieg aus fossilen Brennstoffen", "alle Treibhausgase angehen, auch Methan und Landwirtschaft"],
+      "handlung_seiten": "S. 29–30, 60, 103"
+    },
+    {
+      "nr": 2, "id": "biosphaere", "name": "Biosphäre", "name_en": "Change in Biosphere Integrity",
+      "status": "stark", "trend": "verschlechtert sich",
+      "worum": "Vielfalt und Funktionieren allen Lebens an Land, im Süßwasser und im Meer. Hauptursachen: Ausdehnung von Acker- und Weideland, Zerschneidung der Landschaft, Fischerei und Holzeinschlag.",
+      "worum_seiten": "S. 7, 64",
+      "kontrollgroesse": "Aussterberate (E/MSY)", "richtung": "höher = schlechter",
+      "aktuell": "100–1000", "grenzwert": "unter 10", "hochrisiko": "100",
+      "skala": {"punkte": [1, 10, 100, 1000], "aktuell": [100, 1000], "log": true},
+      "zusatz": "HANPP: 21–30 % statt höchstens 10 %",
+      "zahlen_seiten": "S. 61–62, 107",
+      "folgen": ["Natur reguliert Kohlenstoff, Wasser, Nährstoffe, Böden und Klima schlechter", "weniger CO₂-Speicherung → Klimawandel könnte sich beschleunigen", "Bestäubung und Schädlingsregulierung gehen verloren"],
+      "folgen_seiten": "S. 7, 41, 64–65",
+      "handlung": ["Ökosysteme schützen und wiederherstellen", "Biodiversitätsrahmen Kunming-Montreal umsetzen", "Meeresschutz: Hochseeabkommen (seit 2026 in Kraft)"],
+      "handlung_seiten": "S. 29–30, 48, 68, 103",
+      "vertiefung": true
+    },
+    {
+      "nr": 3, "id": "landnutzung", "name": "Landnutzungswandel", "name_en": "Land System Change",
+      "status": "ueberschritten", "trend": "verschlechtert sich",
+      "worum": "Verlust und Schädigung natürlicher Landschaften, vor allem von Wäldern – durch Landwirtschaft, Holzeinschlag und Infrastruktur, zunehmend auch durch Hitze, Dürre und Brände.",
+      "worum_seiten": "S. 7",
+      "kontrollgroesse": "Verbleibende Waldfläche", "richtung": "niedriger = schlechter",
+      "aktuell": "64 %", "grenzwert": "78 %", "hochrisiko": "54 %",
+      "skala": {"punkte": [100, 78, 54, 30], "aktuell": [64, 64]},
+      "zusatz": "Anstieg gegenüber früher (59 %) = Rechenkorrektur, keine Erholung",
+      "zahlen_seiten": "S. 21, 68, 73, 107",
+      "folgen": ["gespeicherter Kohlenstoff wird freigesetzt", "Wasserstress, mehr Brand- und Hochwasserrisiko", "bis zu 40 % des Amazonas könnten savannenartig werden"],
+      "folgen_seiten": "S. 7, 71",
+      "handlung": ["Ökosysteme schützen und wiederherstellen", "Ernährungssysteme umgestalten", "UN-Wüstenkonvention nutzen"],
+      "handlung_seiten": "S. 29, 68, 103"
+    },
+    {
+      "nr": 4, "id": "suesswasser", "name": "Süßwasser", "name_en": "Freshwater Change",
+      "status": "ueberschritten", "trend": "verschlechtert sich",
+      "worum": "Abweichungen beim blauen Wasser (Flüsse, Seen, Grundwasser) und beim grünen Wasser (Bodenfeuchte) – ungewöhnlich trocken oder nass. Ursachen: Klimawandel, Bewässerung, Wasserbauten, Agrarflächen.",
+      "worum_seiten": "S. 7, 74, 78",
+      "kontrollgroesse": "Blaues Wasser (% der Landfläche)", "richtung": "höher = schlechter",
+      "aktuell": "22,6 %", "grenzwert": "12,9 %", "hochrisiko": "50 %*",
+      "skala": {"punkte": [0, 12.9, 50, 80], "aktuell": [22.6, 22.6]},
+      "zusatz": "Grünes Wasser: 22,0 % statt höchstens 12,4 % · *vorläufig",
+      "zahlen_seiten": "S. 74–75, 107",
+      "folgen": ["mehr Dürren und Überschwemmungen, sinkendes Grundwasser", "Ökosysteme unter Stress, mehr Brand- und Hochwasserrisiko", "tauender Permafrost kann CO₂ und Methan freisetzen"],
+      "folgen_seiten": "S. 7, 74, 78",
+      "handlung": ["Ernährung umstellen, weniger Lebensmittel verschwenden", "koordiniert handeln (Klima, Ernährung, Land, Wasser) – Zielkonflikte beachten", "UN-Wüstenkonvention nutzen"],
+      "handlung_seiten": "S. 30, 103"
+    },
+    {
+      "nr": 5, "id": "stickstoff-phosphor", "name": "Stickstoff und Phosphor", "name_en": "Biogeochemical Flows",
+      "status": "stark", "trend": "verschlechtert sich",
+      "worum": "Der Mensch hat die Flüsse von Stickstoff und Phosphor stark erhöht, vor allem durch Dünger. Treiber ist die Nachfrage nach Nahrung, besonders nach tierischen Produkten.",
+      "worum_seiten": "S. 7, 83",
+      "kontrollgroesse": "Stickstofffixierung (Tg/Jahr)", "richtung": "höher = schlechter",
+      "aktuell": "165", "grenzwert": "62", "hochrisiko": "82",
+      "skala": {"punkte": [0, 62, 82, 180], "aktuell": [165, 165]},
+      "zusatz": "Phosphor regional: 18,2 statt 6,2 Tg/Jahr",
+      "zahlen_seiten": "S. 79–80, 107",
+      "folgen": ["Algenblüten und sauerstoffarme „Todeszonen“", "Artenverlust in Gewässern; Fischerei und Trinkwasser gefährdet", "Nachwirkung über Jahrzehnte"],
+      "folgen_seiten": "S. 7, 83",
+      "handlung": ["Nährstoffeffizienz in der Landwirtschaft steigern", "Ernährungssysteme umgestalten, weniger Lebensmittelverschwendung"],
+      "handlung_hinweis": "PHC nennt keine weitere Maßnahme ausdrücklich",
+      "handlung_seiten": "S. 29–30, 83"
+    },
+    {
+      "nr": 6, "id": "ozeanversauerung", "name": "Ozeanversauerung", "name_en": "Ocean Acidification",
+      "status": "ueberschritten", "trend": "verschlechtert sich",
+      "worum": "Das Meer nimmt etwa ein Viertel des menschlichen CO₂ auf und wird dadurch saurer. Korallen, Muscheln und andere Kalkbildner können Schalen und Skelette schwerer bauen.",
+      "worum_seiten": "S. 84, 86",
+      "kontrollgroesse": "Aragonit-Sättigung Ω", "richtung": "niedriger = schlechter",
+      "aktuell": "2,85", "grenzwert": "2,86", "hochrisiko": "2,50*",
+      "skala": {"punkte": [3.2, 2.86, 2.5, 2.2], "aktuell": [2.85, 2.85]},
+      "zusatz": "*vorläufig",
+      "zahlen_seiten": "S. 84, 107",
+      "folgen": ["Schalenschäden bei Flügelschnecken, Korallen unter Druck", "Nahrungsnetze und Fischerei könnten gestört werden", "Ozean könnte weniger CO₂ aufnehmen"],
+      "folgen_seiten": "S. 7–8, 84",
+      "handlung": ["Ausstieg aus fossilen Brennstoffen"],
+      "handlung_hinweis": "PHC nennt keine weitere Maßnahme ausdrücklich",
+      "handlung_seiten": "S. 29–30"
+    },
+    {
+      "nr": 7, "id": "aerosole", "name": "Aerosole", "name_en": "Atmospheric Aerosol Loading",
+      "status": "regional", "trend": "global verbessert",
+      "worum": "Schwebeteilchen aus Verbrennung, Industrie, Verkehr, Staub und Rauch beeinflussen Sonnenlicht, Wolken und Niederschlag. Über Südasien liegt die AOD mit 0,32 über dem regionalen Grenzwert von 0,25.",
+      "worum_seiten": "S. 8, 90, 94",
+      "kontrollgroesse": "Nord-Süd-Unterschied der AOD", "richtung": "höher = schlechter",
+      "aktuell": "0,07", "grenzwert": "0,10", "hochrisiko": "0,25",
+      "skala": {"punkte": [0, 0.1, 0.25, 0.4], "aktuell": [0.07, 0.07]},
+      "zusatz": "",
+      "zahlen_seiten": "S. 90–91, 107",
+      "folgen_vorspann": "bei hoher Belastung:",
+      "folgen": ["Monsunregen in Südasien sinkt in Modellrechnungen um 10 bis 20 %", "Gesundheitsschäden, geringere Ernten", "ihr Rückgang kann die Erwärmung beschleunigen"],
+      "folgen_seiten": "S. 8, 90, 94",
+      "handlung": ["Aerosol-Emissionen verringern – Zielkonflikt beachten", "Ausstieg aus fossilen Brennstoffen"],
+      "handlung_hinweis": "PHC nennt keine weitere Maßnahme ausdrücklich",
+      "handlung_seiten": "S. 29–30, 90"
+    },
+    {
+      "nr": 8, "id": "ozonschicht", "name": "Ozonschicht", "name_en": "Stratospheric Ozone Depletion",
+      "status": "sicher", "trend": "stabil",
+      "worum": "Die Ozonschicht schützt vor UV-Strahlung. FCKW haben sie geschädigt; dank Montrealer Protokoll hat sie sich erholt. Wichtigste verbleibende Quelle ozonabbauender Stoffe: Lachgas.",
+      "worum_seiten": "S. 8, 95, 97",
+      "kontrollgroesse": "Ozonmenge (DU)", "richtung": "niedriger = schlechter",
+      "aktuell": "285,7", "grenzwert": "277", "hochrisiko": "263",
+      "skala": {"punkte": [300, 277, 263, 240], "aktuell": [285.7, 285.7]},
+      "zusatz": "",
+      "zahlen_seiten": "S. 95, 107",
+      "folgen_vorspann": "bei erneutem Abbau:",
+      "folgen": ["mehr Hautkrebs und Grauer Star", "Schäden an Phytoplankton, Ernten und Wäldern", "veränderte Luftströmungen und Klima"],
+      "folgen_seiten": "S. 97",
+      "handlung": ["ozonabbauende Stoffe kontrollieren wie im Montrealer Protokoll"],
+      "handlung_hinweis": "PHC nennt keine weitere Maßnahme ausdrücklich",
+      "handlung_seiten": "S. 30, 97, 103"
+    },
+    {
+      "nr": 9, "id": "neuartige-substanzen", "name": "Neuartige Substanzen", "name_en": "Novel Entities",
+      "status": "stark", "trend": "verschlechtert sich",
+      "worum": "Vom Menschen geschaffene Stoffe wie Chemikalien, Plastik, Pestizide und PFAS gelangen schneller in die Umwelt, als sie geprüft werden können. Über 350.000 Chemikalien sind registriert.",
+      "worum_seiten": "S. 8, 53",
+      "kontrollgroesse": "Anteil ungeprüft freigesetzter Chemikalien", "richtung": "höher = schlechter",
+      "aktuell": "über 0 %", "grenzwert": "0 %", "hochrisiko": "kein Wert",
+      "skala": {"position": 90},
+      "zusatz": "Zustand laut PHC trotzdem: Hochrisikozone",
+      "zahlen_seiten": "S. 17, 100, 107",
+      "folgen": ["langlebig, weltweit verbreitet, reichern sich in Lebewesen an", "dauerhafte Schäden an Ökosystemen, Nahrung, Wasser und Gesundheit", "wirken auf andere planetare Grenzen"],
+      "folgen_seiten": "S. 8, 53",
+      "handlung": ["weniger, weniger vielfältige und von Anfang an sichere Stoffe", "gefährliche Stoffe nur für unverzichtbare Zwecke", "UN-Plastikabkommen"],
+      "handlung_seiten": "S. 53, 103"
+    }
+  ],
+  "vertiefung_biosphaere": {
+    "titel": "Vertiefung: Veränderung der Biosphärenintegrität",
+    "seiten": "PHC 2026, S. 61–67",
+    "kontrollgroessen": [
+      {"name": "Genetische Vielfalt: Aussterberate", "daten": "100–1000 E/MSY", "grenzwert": "10 E/MSY", "hochrisiko": "100 E/MSY", "referenz": "1 E/MSY (natürliche Hintergrundrate)", "seiten": "61–62, 107"},
+      {"name": "Funktionale Integrität: HANPP (Anteil der natürlichen Pflanzenproduktion, den sich der Mensch aneignet)", "daten": "21–30 %", "grenzwert": "10 % (vorläufig)", "hochrisiko": "20 %", "referenz": "0 % (ohne Menschen)", "seiten": "61, 63, 107"}
+    ],
+    "abschnitte": [
+      {"titel": "Worum geht es – und woher kommt die Belastung?", "text": "Die Biosphäre umfasst alles Leben an Land, im Süßwasser und im Ozean. Ihre Integrität beschreibt die Vielfalt und das Funktionieren dieses Lebens – also die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten. Gemessen wird sie mit zwei Kontrollgrößen: der Aussterberate für die genetische Vielfalt und der HANPP für die funktionale Integrität. Die wichtigsten Ursachen des Artenverlusts sind die rasche Ausdehnung von Acker- und Weideland in intakte Natur und die Zerschneidung der Landschaft. Hinzu kommt die direkte Ausbeutung von Ökosystemen durch Fischerei und Holzeinschlag. Klimawandel, Verschmutzung und eingeschleppte (invasive) Arten verstärken diese Belastungen. Weil die Belastungen auf komplexe Weise zusammenwirken, sind Vorhersagen des künftigen Artenverlusts sehr unsicher. Verstärkt wird der Druck auch durch die Überschreitung anderer Grenzen, etwa durch Dünger und durch Gifte und Plastik.", "seiten": "PHC S. 7, 61, 64"},
+      {"titel": "Was zeigen die Daten?", "text": "Der Grenzwert für die Aussterberate wurde beim Zehnfachen der natürlichen Hintergrundrate festgelegt: weniger als 10 E/MSY. Der Unsicherheitsbereich reicht von 10 bis 100 E/MSY; vorsorglich wurde der untere Wert gewählt. Die aktuelle Aussterberate wird auf 100–1000 E/MSY geschätzt – das ist die Hochrisikozone. Die HANPP liegt bei 21–30 % und damit mehr als doppelt so hoch wie der vorläufige Grenzwert von 10 %; ab 20 % beginnt die Hochrisikozone. Der PHC 2026 zeigt erstmals mehrere Datensätze; sie kommen zu unterschiedlichen Werten, liegen aber alle in der Hochrisikozone. Über dem sicheren Wert liegt die HANPP spätestens seit Anfang des 20. Jahrhunderts.", "seiten": "PHC S. 21, 61–63"},
+      {"titel": "Wie wird gemessen?", "text": "Die Aussterberate dient vorläufig als Ersatzgröße für den Verlust genetischer Vielfalt. Die Daten stammen vor allem von Wirbeltieren und ausgewählten Gruppen wirbelloser Landtiere. In den letzten 500 Jahren sind mindestens 73 Gattungen von Wirbeltieren verschwunden. Die HANPP wird in Petagramm Kohlenstoff pro Jahr gemessen (1 Petagramm = 1 Milliarde Tonnen) und als Anteil an der natürlichen Pflanzenproduktion angegeben, die es ohne Menschen gäbe. Manche Datensätze beruhen allein auf einem Computermodell der Vegetation, andere auf Statistiken über Ernten und Landnutzung, kombiniert mit Modellen.", "seiten": "PHC S. 62–64, 66"},
+      {"titel": "Welche Folgen hat das?", "text": "Die Biosphäre reguliert und beeinflusst die meisten anderen Prozesse des Erdsystems: Sie steuert Stoffkreisläufe und Energiehaushalt mit. Wälder beeinflussen über Verdunstung und Feuchtigkeitsrecycling die Niederschläge ihrer Region, Feuchtgebiete und Moore speichern langfristig Kohlenstoff. Gehen sie verloren, schwächt das die Pufferwirkung der Biosphäre und kann Kipppunkt-Dynamiken verstärken. Rund 60 % der Agrarflächen fehlt die nötige Vielfalt für Bestäubung und natürliche Schädlingsregulierung – dabei sind mehr als 75 % der Nahrungspflanzenarten auf Bestäuber angewiesen.", "seiten": "PHC S. 64–65"},
+      {"titel": "Was diskutiert die Forschung?", "text": "Die beiden Kontrollgrößen erfassen nur ausgewählte Teile der Biosphäre. Deshalb wurde der Indikator EcoRisk entwickelt: Auf 60 % der eisfreien Landfläche werden lokale Grenzwerte überschritten, 38 % haben bereits ein hohes Risiko der Schädigung. IPBES-Indikatoren (Bericht 2019) zeigen Rückgänge bis auf 25 % des ursprünglichen Zustands; der nächste Bericht ist für 2028 angekündigt. Das Leben im Meer ist noch nicht umfassend erfasst: Rund 91 % der geschätzt 2,2 Millionen Meeresarten sind noch nicht beschrieben. EcoRisk, IPBES- und Meeresindikatoren sind noch nicht Teil der offiziellen Bewertung.", "seiten": "PHC S. 21, 65–67"}
+    ]
+  },
+  "begriffe": [
+    {"begriff": "Grenzwert", "erklaerung": "Zahl, ab der der sichere Bereich verlassen ist."},
+    {"begriff": "Hochrisiko ab", "erklaerung": "Beginn der Hochrisikozone. Bei Wald, Ω und Ozon bedeutet ein niedrigerer Wert mehr Belastung."},
+    {"begriff": "ppm", "erklaerung": "Teile pro Million."},
+    {"begriff": "E/MSY", "erklaerung": "„Extinctions per Million Species-Years“: Aussterbefälle pro Million Arten und Jahr. 1 E/MSY bedeutet, dass pro Jahr eine von einer Million Arten ausstirbt."},
+    {"begriff": "Hintergrundrate", "erklaerung": "Natürliches Aussterben ohne Einfluss des Menschen, geschätzt etwa 1 E/MSY."},
+    {"begriff": "HANPP", "erklaerung": "Human Appropriation of Net Primary Production: Anteil der Pflanzenproduktion, den sich der Mensch aneignet – durch Ernte und indem Landwirtschaft, Forstwirtschaft und Siedlungen das Pflanzenwachstum hemmen."},
+    {"begriff": "Nettoprimärproduktion (NPP)", "erklaerung": "Biomasse, die Pflanzen durch Fotosynthese aufbauen, abzüglich dessen, was sie selbst für ihre Atmung verbrauchen. Sie ist der Energiezufluss in die Biosphäre."},
+    {"begriff": "Gattung", "erklaerung": "Gruppe nah verwandter Arten mit wahrscheinlich gemeinsamen Vorfahren."},
+    {"begriff": "Invasive Art", "erklaerung": "Vom Menschen in ein neues Gebiet eingeschleppte Art."},
+    {"begriff": "Ökosystemleistung", "erklaerung": "Nutzen, den Ökosysteme für das Wohlergehen der Menschen erbringen."},
+    {"begriff": "IPBES", "erklaerung": "Weltbiodiversitätsrat; bewertet regelmäßig den Zustand der Natur."},
+    {"begriff": "EcoRisk", "erklaerung": "Indikator, berechnet mit einem globalen Vegetationsmodell; zeigt auch Schäden in Gebieten ohne menschliche Landnutzung."},
+    {"begriff": "Tg", "erklaerung": "Teragramm = Million Tonnen."},
+    {"begriff": "Ω (Aragonit-Sättigung)", "erklaerung": "Unter 1 greift das Wasser Kalk an."},
+    {"begriff": "AOD", "erklaerung": "Optische Aerosoldicke."},
+    {"begriff": "DU", "erklaerung": "Dobson-Einheit (Ozonmenge)."}
+  ],
+  "zeitungsartikel": [
+    {"datei": "bilder/zeitungsartikel-1.jpg", "titel": "Zeitungsartikel 1", "quelle": "Zeitung, Datum – bitte ergänzen", "zusammenfassung": "Kurze Zusammenfassung des Artikels in eigenen Worten – bitte ergänzen."},
+    {"datei": "bilder/zeitungsartikel-2.jpg", "titel": "Zeitungsartikel 2", "quelle": "Zeitung, Datum – bitte ergänzen", "zusammenfassung": "Kurze Zusammenfassung des Artikels in eigenen Worten – bitte ergänzen."}
+  ],
+  "quiz": [
+    {"frage": "Wie viele der neun planetaren Grenzen sind laut PHC 2026 überschritten?", "antworten": ["5", "6", "7", "9"], "richtig": 2, "erklaerung": "7 von 9 – bei allen sieben verschlechtert sich der Trend (S. 7, 9)."},
+    {"frage": "Welche Grenze liegt im sicheren Bereich?", "antworten": ["Süßwasser", "Ozonschicht", "Ozeanversauerung", "Landnutzungswandel"], "richtig": 1, "erklaerung": "Die Ozonschicht hat sich dank Montrealer Protokoll erholt (S. 8, 95)."},
+    {"frage": "Wie hoch ist die CO₂-Konzentration aktuell?", "antworten": ["350 ppm", "400 ppm", "426 ppm", "450 ppm"], "richtig": 2, "erklaerung": "426 ppm – der Grenzwert liegt bei 350 ppm (S. 55–57)."},
+    {"frage": "Die Aussterberate liegt bei 100–1000 E/MSY. Wo liegt der Grenzwert?", "antworten": ["unter 1", "unter 10", "unter 100", "unter 1000"], "richtig": 1, "erklaerung": "Unter 10 E/MSY – das Zehnfache der natürlichen Hintergrundrate (S. 61–62)."},
+    {"frage": "HANPP 21–30 % bedeutet …", "antworten": ["21–30 % aller Arten sind ausgestorben", "Von 100 Einheiten Pflanzenenergie beanspruchen wir 21 bis 30", "21–30 % der Erde sind bebaut", "Der Wald ist um 21–30 % geschrumpft"], "richtig": 1, "erklaerung": "Von je 100 Einheiten Pflanzenenergie, die die Natur ohne Menschen hervorbringen würde, beanspruchen wir 21 bis 30 (S. 63–64)."},
+    {"frage": "Welche Maßnahme entlastet Klima, Ozean und Luft zugleich?", "antworten": ["Mehr Dünger", "Ausstieg aus fossilen Brennstoffen", "Mehr Bewässerung", "Neue Chemikalien"], "richtig": 1, "erklaerung": "Der Ausstieg aus fossilen Brennstoffen entlastet die Grenzen 1, 6 und 7 (S. 29–30)."},
+    {"frage": "Bei welcher Kontrollgröße bedeutet ein NIEDRIGERER Wert mehr Belastung?", "antworten": ["CO₂-Konzentration", "Stickstofffixierung", "Verbleibende Waldfläche", "Blaues Wasser"], "richtig": 2, "erklaerung": "Bei Wald, Aragonit-Sättigung Ω und Ozon ist niedriger schlechter."},
+    {"frage": "Was ist heute die wichtigste Quelle ozonabbauender Stoffe?", "antworten": ["FCKW", "Lachgas", "Methan", "Plastik"], "richtig": 1, "erklaerung": "Lachgas (S. 97)."}
+  ]
+}
