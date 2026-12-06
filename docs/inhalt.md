@@ -1,251 +1,153 @@
-# Planetare Grenzen 2026
+# Veränderung der Biosphärenintegrität (Change in Biosphere Integrity)
 
-Neun Grenzen unseres Planeten – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026
+Planetare Grenze Nr. 2 – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026
 
-Stand: 2026-12-06 · Quelle: Caesar, L., Sakschewski, B. et al. (2026): Planetary Health Check 2026. A Scientific Assessment of the State of Our Planet. Planetary Boundaries Science Lab, Potsdam-Institut für Klimafolgenforschung (PIK). DOI 10.48485/pik.2026.25 (CC BY 4.0)
+Status: stark überschritten · Trend: verschlechtert sich · PHC 2026, S. 61–67
 
-## Auf einen Blick
+Quelle: Caesar, L., Sakschewski, B. et al. (2026): Planetary Health Check 2026. A Scientific Assessment of the State of Our Planet. Planetary Boundaries Science Lab, Potsdam-Institut für Klimafolgenforschung (PIK). DOI 10.48485/pik.2026.25 (CC BY 4.0). Stand: 2026-12-06
 
-- **7 von 9 Grenzen sind überschritten**: Bei allen sieben verschlechtert sich der Trend. (S. 7, 9)
-- **Eine Maßnahme – mehrere Grenzen**: Der Ausstieg aus fossilen Brennstoffen entlastet Klima (1), Ozean (6) und Luft (7); umgestaltete Ernährungssysteme helfen bei Land (3), Süßwasser (4) sowie Stickstoff und Phosphor (5). (S. 29–30)
-- **Es geht!**: Die Ozonschicht zeigt, dass sich Grenzüberschreitungen umkehren lassen. (S. 103)
+## Kontrollgrößen
 
-## Die neun Grenzen
+| Kontrollgröße | aktuell | Grenzwert | Hochrisiko ab | Referenzwert | PHC S. |
+|---|---|---|---|---|---|
+| Genetische Vielfalt: Aussterberate | 100–1000 E/MSY | 10 E/MSY | 100 E/MSY | 1 E/MSY (natürliche Hintergrundrate) | S. 61–62, 107 |
+| Funktionale Integrität: HANPP (Anteil der natürlichen Pflanzenproduktion, den sich der Mensch aneignet) | 21–30 % | 10 % (vorläufig) | 20 % | 0 % (ohne Menschen) | S. 61, 63, 107 |
 
-| Nr | Grenze | Status | Trend | Kontrollgröße | aktuell | Grenzwert | Hochrisiko ab |
-|---|---|---|---|---|---|---|---|
-| 1 | Klimawandel | stark überschritten | verschlechtert sich | CO₂-Konzentration (höher = schlechter) | 426 ppm | 350 ppm | 450 ppm |
-| 2 | Biosphäre | stark überschritten | verschlechtert sich | Aussterberate (E/MSY) (höher = schlechter) | 100–1000 | unter 10 | 100 |
-| 3 | Landnutzungswandel | überschritten | verschlechtert sich | Verbleibende Waldfläche (niedriger = schlechter) | 64 % | 78 % | 54 % |
-| 4 | Süßwasser | überschritten | verschlechtert sich | Blaues Wasser (% der Landfläche) (höher = schlechter) | 22,6 % | 12,9 % | 50 %* |
-| 5 | Stickstoff und Phosphor | stark überschritten | verschlechtert sich | Stickstofffixierung (Tg/Jahr) (höher = schlechter) | 165 | 62 | 82 |
-| 6 | Ozeanversauerung | überschritten | verschlechtert sich | Aragonit-Sättigung Ω (niedriger = schlechter) | 2,85 | 2,86 | 2,50* |
-| 7 | Aerosole | global sicher, regional überschritten | global verbessert | Nord-Süd-Unterschied der AOD (höher = schlechter) | 0,07 | 0,10 | 0,25 |
-| 8 | Ozonschicht | im sicheren Bereich | stabil | Ozonmenge (DU) (niedriger = schlechter) | 285,7 | 277 | 263 |
-| 9 | Neuartige Substanzen | stark überschritten | verschlechtert sich | Anteil ungeprüft freigesetzter Chemikalien (höher = schlechter) | über 0 % | 0 % | kein Wert |
+## Worum geht es?
 
-### 1 Klimawandel (Climate Change)
+Die Biosphäre umfasst alles Leben an Land, im Süßwasser und im Ozean. Ihre Integrität beschreibt die Vielfalt und das Funktionieren dieses Lebens – also die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten.
 
-Status: stark überschritten · Trend: verschlechtert sich
+Sie hängt von der Zusammensetzung und Vielfalt der Arten und von ihrem Zusammenspiel in Ökosystemen ab. Gemessen wird sie mit zwei Kontrollgrößen: der Aussterberate für die genetische Vielfalt und der HANPP für die funktionale Integrität.
 
-Der Mensch stört den Energiehaushalt der Erde – vor allem durch Treibhausgase aus fossilen Brennstoffen und Landnutzung. Die Erwärmung hat sich beschleunigt: 2016–2025 etwa 0,30 °C pro Jahrzehnt. (S. 7, 14)
+Die Belastungen wirken oft auf komplexe Weise zusammen; deshalb sind Vorhersagen des künftigen Artenverlusts sehr unsicher.
 
-**CO₂-Konzentration** (höher = schlechter): aktuell 426 ppm, Grenzwert 350 ppm, Hochrisiko ab 450 ppm. Strahlungsantrieb: +3,10 W/m² → schon Hochrisikozone (ab +1,5) (S. 55–57, 107)
+(PHC S. 7, 61, 64)
 
-Folgen:
-- Hitzewellen, Dürren, Überschwemmungen, Stürme
-- Eisschmelze, steigender Meeresspiegel
-- Kipppunkte werden wahrscheinlicher
+### Ursachen
 
-Handlungsoptionen laut PHC 2026:
-- Pariser Abkommen: zurück unter 1,5 °C
-- Ausstieg aus fossilen Brennstoffen
-- alle Treibhausgase angehen, auch Methan und Landwirtschaft
+- Hauptursache: **Acker- und Weideland** – Rasche Ausdehnung von Acker- und Weideland in intakte Natur.
+- Hauptursache: **Zerschneidung** – Die Zerschneidung der Landschaft, die dadurch entsteht.
+- Hauptursache: **Fischerei und Holzeinschlag** – Direkte Ausbeutung von Ökosystemen.
+- Verstärker: **Klimawandel** – Verstärkt die Belastungen.
+- Verstärker: **Verschmutzung** – Verstärkt die Belastungen.
+- Verstärker: **Invasive Arten** – Vom Menschen eingeschleppte Arten verdrängen heimische.
+- Andere Grenzen: **Dünger** – Überschreitung der Grenze „biogeochemische Kreisläufe“.
+- Andere Grenzen: **Gifte und Plastik** – Überschreitung der Grenze „neuartige Substanzen“.
 
-### 2 Biosphäre (Change in Biosphere Integrity)
+## Was zeigen die Daten?
 
-Status: stark überschritten · Trend: verschlechtert sich
+Der Grenzwert für die Aussterberate wurde beim Zehnfachen der natürlichen Hintergrundrate festgelegt: weniger als 10 E/MSY. Wo genau der Grenzwert liegen sollte, ist unsicher – der Unsicherheitsbereich reicht von 10 bis 100 E/MSY; vorsorglich wurde der untere Wert gewählt.
 
-Vielfalt und Funktionieren allen Lebens an Land, im Süßwasser und im Meer. Hauptursachen: Ausdehnung von Acker- und Weideland, Zerschneidung der Landschaft, Fischerei und Holzeinschlag. (S. 7, 64)
+Die aktuelle Aussterberate wird auf 100–1000 E/MSY geschätzt – das ist die Hochrisikozone. Neue Schätzungen zur genetischen Vielfalt gibt es seit dem letzten PHC nicht.
 
-**Aussterberate (E/MSY)** (höher = schlechter): aktuell 100–1000, Grenzwert unter 10, Hochrisiko ab 100. HANPP: 21–30 % statt höchstens 10 % (S. 61–62, 107)
+Die HANPP liegt bei 21–30 % und damit mehr als doppelt so hoch wie der vorläufige Grenzwert von 10 %; ab 20 % beginnt die Hochrisikozone. Der PHC 2026 zeigt erstmals mehrere Datensätze; sie kommen zu unterschiedlichen Werten, liegen aber alle in der Hochrisikozone. Über dem sicheren Wert liegt die HANPP spätestens seit Anfang des 20. Jahrhunderts.
 
-Folgen:
+(PHC S. 21, 61–63)
+
+### Begriff erklärt: HANPP
+
+Pflanzen und andere Lebewesen, die Fotosynthese betreiben, bauen Biomasse auf. Einen Teil davon verbrauchen sie selbst für ihre Atmung; was übrig bleibt, ist die Nettoprimärproduktion (NPP). Sie ist der Energiezufluss in die Biosphäre, von dem alle Lebensprozesse abhängen.
+
+Der Mensch beansprucht davon einen Teil – durch Ernte (Nahrung, Futter, Brennstoff, Fasern) und indem Landwirtschaft, Forstwirtschaft und Siedlungen das Pflanzenwachstum hemmen. Diese Energie fehlt den natürlichen Ökosystemen und beeinträchtigt ihr Funktionieren.
+
+21–30 % heißt: Von je 100 Einheiten Pflanzenenergie, die die Natur ohne Menschen hervorbringen würde, beanspruchen wir 21 bis 30.
+(PHC S. 63–64)
+
+## Wie wird gemessen?
+
+Die Aussterberate dient vorläufig als Ersatzgröße für den Verlust genetischer Vielfalt. Die Daten stammen vor allem von Wirbeltieren und von ausgewählten Gruppen wirbelloser Landtiere. Eine Auswertung, wie viele ganze Gattungen pro Jahrhundert ausgestorben sind, zeigt: In den letzten 500 Jahren sind mindestens 73 Gattungen von Wirbeltieren verschwunden.
+
+Die HANPP wird in Petagramm Kohlenstoff pro Jahr gemessen (1 Petagramm = 1 Milliarde Tonnen) und im PHC als Anteil an der natürlichen Pflanzenproduktion angegeben, die es ohne Menschen gäbe.
+
+Die Datensätze arbeiten mit unterschiedlichen Methoden: Einer beruht allein auf einem Computermodell der Vegetation, andere auf Statistiken über Ernten und Landnutzung, die mit Modellen kombiniert werden. Ein Datensatz liefert niedrigere Werte, vor allem weil er die Entwaldung nicht einrechnet und einen geringeren Bedarf an Weideflächen annimmt. Die Weltkarte der HANPP zeigt Werte für das Jahr 2010.
+
+(PHC S. 62–64, 66)
+
+## Welche Folgen hat das?
+
+Die Biosphäre reguliert und beeinflusst die meisten anderen Prozesse des Erdsystems. Sie steuert die Stoffkreisläufe und den Energiehaushalt mit; ändern sich Artenvielfalt, Zusammensetzung von Ökosystemen und das Zusammenspiel der Arten, kann diese Regulierung stark nachlassen.
+
+Es gibt deutliche Hinweise, dass die Biosphäre Klima und Süßwassersysteme stabilisiert und Kipppunkt-Dynamiken abmildert: Wälder beeinflussen über Verdunstung und Feuchtigkeitsrecycling die Niederschläge in ihrer Region, Feuchtgebiete und Moore speichern langfristig Kohlenstoff. Gehen sie verloren, schwächt das die Pufferwirkung der Biosphäre und kann Kipppunkt-Dynamiken verstärken.
+
+Außerdem drohen unersetzliche Quellen für Futter, Energie, Materialien und Arzneimittel verloren zu gehen, und die Speicherung von CO₂ nimmt ab, was den Klimawandel beschleunigen könnte.
+
+(PHC S. 7, 41, 64–65)
+
 - Natur reguliert Kohlenstoff, Wasser, Nährstoffe, Böden und Klima schlechter
 - weniger CO₂-Speicherung → Klimawandel könnte sich beschleunigen
 - Bestäubung und Schädlingsregulierung gehen verloren
 
-Handlungsoptionen laut PHC 2026:
+## Was diskutiert die Forschung?
+
+Die beiden Kontrollgrößen erfassen nur ausgewählte Teile der Biosphäre, nicht ihre ganze Vielfalt. Die HANPP misst vor allem den Druck des Menschen; Veränderungen im Funktionieren der Ökosysteme, etwa in der Struktur der Vegetation oder der gespeicherten Biomasse, übersieht sie.
+
+Deshalb wurde der Indikator EcoRisk entwickelt, berechnet mit einem globalen Vegetationsmodell. Anders als die HANPP zeigt EcoRisk auch Schäden in Gebieten ohne menschliche Landnutzung, etwa in Wüsten und Polargebieten.
+
+Das Leben im Meer ist noch nicht umfassend erfasst: Die Aussterberaten beruhen vor allem auf Wirbeltieren, im Meer sind aber wirbellose Tiere wie Borstenwürmer, Krebstiere und Stachelhäuter die artenreichsten Gruppen. Auch das Funktionieren des Lebens im Meer fehlt bisher im Rahmenwerk; mögliche künftige Kontrollgrößen sind der Verlust küstennaher Lebensräume wie Mangroven und Seegraswiesen und der Rückgang befischter Bestände.
+
+EcoRisk, IPBES- und Meeresindikatoren sind noch nicht Teil der offiziellen Bewertung. Der nächste IPBES-Bericht ist für 2028 angekündigt.
+
+(PHC S. 21, 65–67)
+
+## Zahlen
+
+- 60 % der Agrarflächen fehlt die nötige Vielfalt für Bestäubung und natürliche Schädlingsregulierung. (S. 64–65)
+- über 75 % der Nahrungspflanzenarten sind auf Bestäuber angewiesen. (S. 64–65)
+- 60 % der eisfreien Landfläche überschreiten laut EcoRisk lokale Grenzwerte. (S. 65–66)
+- 38 % der eisfreien Landfläche haben laut EcoRisk bereits ein hohes Risiko der Schädigung. (S. 65–66)
+- bis auf 25 % des ursprünglichen Zustands sinken IPBES-Indikatoren (Bericht 2019). (S. 66)
+- 91 % der ~2,2 Mio. Meeresarten sind noch nicht wissenschaftlich beschrieben. (S. 66–67)
+
+## Handlungsoptionen laut PHC 2026
+
 - Ökosysteme schützen und wiederherstellen
 - Biodiversitätsrahmen Kunming-Montreal umsetzen
 - Meeresschutz: Hochseeabkommen (seit 2026 in Kraft)
+(PHC S. 29–30, 48, 68, 103)
 
-### 3 Landnutzungswandel (Land System Change)
+## Einordnung
 
-Status: überschritten · Trend: verschlechtert sich
+Die Biosphäre ist eine von neun planetaren Grenzen. Laut PHC 2026 sind 7 von 9 überschritten – die Biosphäre gehört zu den am stärksten überschrittenen. Sie ist eng mit den anderen Grenzen verknüpft: Landnutzung, Dünger, Klimawandel sowie Gifte und Plastik setzen ihr zu, umgekehrt stabilisiert eine intakte Biosphäre Klima und Wasserkreisläufe.
 
-Verlust und Schädigung natürlicher Landschaften, vor allem von Wäldern – durch Landwirtschaft, Holzeinschlag und Infrastruktur, zunehmend auch durch Hitze, Dürre und Brände. (S. 7)
+- 1 Klimawandel: stark überschritten
+- 2 Biosphäre: stark überschritten
+- 3 Landnutzungswandel: überschritten
+- 4 Süßwasser: überschritten
+- 5 Stickstoff und Phosphor: stark überschritten
+- 6 Ozeanversauerung: überschritten
+- 7 Aerosole: global sicher, regional überschritten
+- 8 Ozonschicht: im sicheren Bereich
+- 9 Neuartige Substanzen: stark überschritten
 
-**Verbleibende Waldfläche** (niedriger = schlechter): aktuell 64 %, Grenzwert 78 %, Hochrisiko ab 54 %. Anstieg gegenüber früher (59 %) = Rechenkorrektur, keine Erholung (S. 21, 68, 73, 107)
+## Presseartikel (als Foto auf der Webseite)
 
-Folgen:
-- gespeicherter Kohlenstoff wird freigesetzt
-- Wasserstress, mehr Brand- und Hochwasserrisiko
-- bis zu 40 % des Amazonas könnten savannenartig werden
-
-Handlungsoptionen laut PHC 2026:
-- Ökosysteme schützen und wiederherstellen
-- Ernährungssysteme umgestalten
-- UN-Wüstenkonvention nutzen
-
-### 4 Süßwasser (Freshwater Change)
-
-Status: überschritten · Trend: verschlechtert sich
-
-Abweichungen beim blauen Wasser (Flüsse, Seen, Grundwasser) und beim grünen Wasser (Bodenfeuchte) – ungewöhnlich trocken oder nass. Ursachen: Klimawandel, Bewässerung, Wasserbauten, Agrarflächen. (S. 7, 74, 78)
-
-**Blaues Wasser (% der Landfläche)** (höher = schlechter): aktuell 22,6 %, Grenzwert 12,9 %, Hochrisiko ab 50 %*. Grünes Wasser: 22,0 % statt höchstens 12,4 % · *vorläufig (S. 74–75, 107)
-
-Folgen:
-- mehr Dürren und Überschwemmungen, sinkendes Grundwasser
-- Ökosysteme unter Stress, mehr Brand- und Hochwasserrisiko
-- tauender Permafrost kann CO₂ und Methan freisetzen
-
-Handlungsoptionen laut PHC 2026:
-- Ernährung umstellen, weniger Lebensmittel verschwenden
-- koordiniert handeln (Klima, Ernährung, Land, Wasser) – Zielkonflikte beachten
-- UN-Wüstenkonvention nutzen
-
-### 5 Stickstoff und Phosphor (Biogeochemical Flows)
-
-Status: stark überschritten · Trend: verschlechtert sich
-
-Der Mensch hat die Flüsse von Stickstoff und Phosphor stark erhöht, vor allem durch Dünger. Treiber ist die Nachfrage nach Nahrung, besonders nach tierischen Produkten. (S. 7, 83)
-
-**Stickstofffixierung (Tg/Jahr)** (höher = schlechter): aktuell 165, Grenzwert 62, Hochrisiko ab 82. Phosphor regional: 18,2 statt 6,2 Tg/Jahr (S. 79–80, 107)
-
-Folgen:
-- Algenblüten und sauerstoffarme „Todeszonen“
-- Artenverlust in Gewässern; Fischerei und Trinkwasser gefährdet
-- Nachwirkung über Jahrzehnte
-
-Handlungsoptionen laut PHC 2026:
-- Nährstoffeffizienz in der Landwirtschaft steigern
-- Ernährungssysteme umgestalten, weniger Lebensmittelverschwendung
-- (PHC nennt keine weitere Maßnahme ausdrücklich)
-
-### 6 Ozeanversauerung (Ocean Acidification)
-
-Status: überschritten · Trend: verschlechtert sich
-
-Das Meer nimmt etwa ein Viertel des menschlichen CO₂ auf und wird dadurch saurer. Korallen, Muscheln und andere Kalkbildner können Schalen und Skelette schwerer bauen. (S. 84, 86)
-
-**Aragonit-Sättigung Ω** (niedriger = schlechter): aktuell 2,85, Grenzwert 2,86, Hochrisiko ab 2,50*. *vorläufig (S. 84, 107)
-
-Folgen:
-- Schalenschäden bei Flügelschnecken, Korallen unter Druck
-- Nahrungsnetze und Fischerei könnten gestört werden
-- Ozean könnte weniger CO₂ aufnehmen
-
-Handlungsoptionen laut PHC 2026:
-- Ausstieg aus fossilen Brennstoffen
-- (PHC nennt keine weitere Maßnahme ausdrücklich)
-
-### 7 Aerosole (Atmospheric Aerosol Loading)
-
-Status: global sicher, regional überschritten · Trend: global verbessert
-
-Schwebeteilchen aus Verbrennung, Industrie, Verkehr, Staub und Rauch beeinflussen Sonnenlicht, Wolken und Niederschlag. Über Südasien liegt die AOD mit 0,32 über dem regionalen Grenzwert von 0,25. (S. 8, 90, 94)
-
-**Nord-Süd-Unterschied der AOD** (höher = schlechter): aktuell 0,07, Grenzwert 0,10, Hochrisiko ab 0,25.  (S. 90–91, 107)
-
-Folgen (bei hoher Belastung):
-- Monsunregen in Südasien sinkt in Modellrechnungen um 10 bis 20 %
-- Gesundheitsschäden, geringere Ernten
-- ihr Rückgang kann die Erwärmung beschleunigen
-
-Handlungsoptionen laut PHC 2026:
-- Aerosol-Emissionen verringern – Zielkonflikt beachten
-- Ausstieg aus fossilen Brennstoffen
-- (PHC nennt keine weitere Maßnahme ausdrücklich)
-
-### 8 Ozonschicht (Stratospheric Ozone Depletion)
-
-Status: im sicheren Bereich · Trend: stabil
-
-Die Ozonschicht schützt vor UV-Strahlung. FCKW haben sie geschädigt; dank Montrealer Protokoll hat sie sich erholt. Wichtigste verbleibende Quelle ozonabbauender Stoffe: Lachgas. (S. 8, 95, 97)
-
-**Ozonmenge (DU)** (niedriger = schlechter): aktuell 285,7, Grenzwert 277, Hochrisiko ab 263.  (S. 95, 107)
-
-Folgen (bei erneutem Abbau):
-- mehr Hautkrebs und Grauer Star
-- Schäden an Phytoplankton, Ernten und Wäldern
-- veränderte Luftströmungen und Klima
-
-Handlungsoptionen laut PHC 2026:
-- ozonabbauende Stoffe kontrollieren wie im Montrealer Protokoll
-- (PHC nennt keine weitere Maßnahme ausdrücklich)
-
-### 9 Neuartige Substanzen (Novel Entities)
-
-Status: stark überschritten · Trend: verschlechtert sich
-
-Vom Menschen geschaffene Stoffe wie Chemikalien, Plastik, Pestizide und PFAS gelangen schneller in die Umwelt, als sie geprüft werden können. Über 350.000 Chemikalien sind registriert. (S. 8, 53)
-
-**Anteil ungeprüft freigesetzter Chemikalien** (höher = schlechter): aktuell über 0 %, Grenzwert 0 %, Hochrisiko ab kein Wert. Zustand laut PHC trotzdem: Hochrisikozone (S. 17, 100, 107)
-
-Folgen:
-- langlebig, weltweit verbreitet, reichern sich in Lebewesen an
-- dauerhafte Schäden an Ökosystemen, Nahrung, Wasser und Gesundheit
-- wirken auf andere planetare Grenzen
-
-Handlungsoptionen laut PHC 2026:
-- weniger, weniger vielfältige und von Anfang an sichere Stoffe
-- gefährliche Stoffe nur für unverzichtbare Zwecke
-- UN-Plastikabkommen
-
-## Vertiefung: Veränderung der Biosphärenintegrität (PHC 2026, S. 61–67)
-
-- **Genetische Vielfalt: Aussterberate**: 100–1000 E/MSY · Grenzwert 10 E/MSY · Hochrisiko ab 100 E/MSY · Referenz 1 E/MSY (natürliche Hintergrundrate)
-- **Funktionale Integrität: HANPP (Anteil der natürlichen Pflanzenproduktion, den sich der Mensch aneignet)**: 21–30 % · Grenzwert 10 % (vorläufig) · Hochrisiko ab 20 % · Referenz 0 % (ohne Menschen)
-
-### Worum geht es – und woher kommt die Belastung?
-
-Die Biosphäre umfasst alles Leben an Land, im Süßwasser und im Ozean. Ihre Integrität beschreibt die Vielfalt und das Funktionieren dieses Lebens – also die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten. Gemessen wird sie mit zwei Kontrollgrößen: der Aussterberate für die genetische Vielfalt und der HANPP für die funktionale Integrität. Die wichtigsten Ursachen des Artenverlusts sind die rasche Ausdehnung von Acker- und Weideland in intakte Natur und die Zerschneidung der Landschaft. Hinzu kommt die direkte Ausbeutung von Ökosystemen durch Fischerei und Holzeinschlag. Klimawandel, Verschmutzung und eingeschleppte (invasive) Arten verstärken diese Belastungen. Weil die Belastungen auf komplexe Weise zusammenwirken, sind Vorhersagen des künftigen Artenverlusts sehr unsicher. Verstärkt wird der Druck auch durch die Überschreitung anderer Grenzen, etwa durch Dünger und durch Gifte und Plastik. (PHC S. 7, 61, 64)
-
-### Was zeigen die Daten?
-
-Der Grenzwert für die Aussterberate wurde beim Zehnfachen der natürlichen Hintergrundrate festgelegt: weniger als 10 E/MSY. Der Unsicherheitsbereich reicht von 10 bis 100 E/MSY; vorsorglich wurde der untere Wert gewählt. Die aktuelle Aussterberate wird auf 100–1000 E/MSY geschätzt – das ist die Hochrisikozone. Die HANPP liegt bei 21–30 % und damit mehr als doppelt so hoch wie der vorläufige Grenzwert von 10 %; ab 20 % beginnt die Hochrisikozone. Der PHC 2026 zeigt erstmals mehrere Datensätze; sie kommen zu unterschiedlichen Werten, liegen aber alle in der Hochrisikozone. Über dem sicheren Wert liegt die HANPP spätestens seit Anfang des 20. Jahrhunderts. (PHC S. 21, 61–63)
-
-### Wie wird gemessen?
-
-Die Aussterberate dient vorläufig als Ersatzgröße für den Verlust genetischer Vielfalt. Die Daten stammen vor allem von Wirbeltieren und ausgewählten Gruppen wirbelloser Landtiere. In den letzten 500 Jahren sind mindestens 73 Gattungen von Wirbeltieren verschwunden. Die HANPP wird in Petagramm Kohlenstoff pro Jahr gemessen (1 Petagramm = 1 Milliarde Tonnen) und als Anteil an der natürlichen Pflanzenproduktion angegeben, die es ohne Menschen gäbe. Manche Datensätze beruhen allein auf einem Computermodell der Vegetation, andere auf Statistiken über Ernten und Landnutzung, kombiniert mit Modellen. (PHC S. 62–64, 66)
-
-### Welche Folgen hat das?
-
-Die Biosphäre reguliert und beeinflusst die meisten anderen Prozesse des Erdsystems: Sie steuert Stoffkreisläufe und Energiehaushalt mit. Wälder beeinflussen über Verdunstung und Feuchtigkeitsrecycling die Niederschläge ihrer Region, Feuchtgebiete und Moore speichern langfristig Kohlenstoff. Gehen sie verloren, schwächt das die Pufferwirkung der Biosphäre und kann Kipppunkt-Dynamiken verstärken. Rund 60 % der Agrarflächen fehlt die nötige Vielfalt für Bestäubung und natürliche Schädlingsregulierung – dabei sind mehr als 75 % der Nahrungspflanzenarten auf Bestäuber angewiesen. (PHC S. 64–65)
-
-### Was diskutiert die Forschung?
-
-Die beiden Kontrollgrößen erfassen nur ausgewählte Teile der Biosphäre. Deshalb wurde der Indikator EcoRisk entwickelt: Auf 60 % der eisfreien Landfläche werden lokale Grenzwerte überschritten, 38 % haben bereits ein hohes Risiko der Schädigung. IPBES-Indikatoren (Bericht 2019) zeigen Rückgänge bis auf 25 % des ursprünglichen Zustands; der nächste Bericht ist für 2028 angekündigt. Das Leben im Meer ist noch nicht umfassend erfasst: Rund 91 % der geschätzt 2,2 Millionen Meeresarten sind noch nicht beschrieben. EcoRisk, IPBES- und Meeresindikatoren sind noch nicht Teil der offiziellen Bewertung. (PHC S. 21, 65–67)
-
-## Eine Maßnahme – mehrere Grenzen
-
-- Ausstieg aus fossilen Brennstoffen: entlastet Klimawandel, Ozeanversauerung, Aerosole
-- Ernährungssysteme umgestalten: entlastet Landnutzungswandel, Süßwasser, Stickstoff und Phosphor
-- Ökosysteme schützen und wiederherstellen: entlastet Biosphäre, Landnutzungswandel
-
-## Zeitungsartikel (als Foto auf der Webseite)
-
-- **Zeitungsartikel 1** (Zeitung, Datum – bitte ergänzen): Kurze Zusammenfassung des Artikels in eigenen Worten – bitte ergänzen. – Bild: bilder/zeitungsartikel-1.jpg
-- **Zeitungsartikel 2** (Zeitung, Datum – bitte ergänzen): Kurze Zusammenfassung des Artikels in eigenen Worten – bitte ergänzen. – Bild: bilder/zeitungsartikel-2.jpg
+- **Planetary Health Check 2026: Druck auf planetare Grenzen nimmt zu** – Pressemitteilung, Potsdam-Institut für Klimafolgenforschung (PIK), 21.09.2026 – https://www.pik-potsdam.de/de/aktuelles/nachrichten/planetary-health-check-2026-druck-auf-planetare-grenzen-nimmt-zu
+  Bei allen sieben überschrittenen Grenzen nimmt die Belastung weiter zu – auch bei der Integrität der Biosphäre. Die Grafik zeigt sie (Nr. 9, „Change in Biosphere Integrity“) mit beiden Kontrollgrößen weit in der Hochrisikozone. Hauptautor Boris Sakschewski warnt: Der Planet könnte einen Teil seiner Fähigkeit verlieren, die Belastungen abzupuffern.
+- **Earth life support systems are flashing red, warns 2026 Planetary Health Check** – Sean Mowbray, Mongabay, 24.09.2026 · Lizenz CC BY-NC-ND 4.0 – https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/
+  Englischsprachiger Bericht: Sieben von neun Grenzen sind überschritten und der Druck steigt. Im Interview erklärt Hauptautor Sakschewski, dass die Kohlenstoffsenke an Land stagniert – wahrscheinlich wegen des Klimawandels und des Verlusts an Biosphärenintegrität durch Artenverlust.
 
 ## Begriffe
 
-- **Grenzwert**: Zahl, ab der der sichere Bereich verlassen ist.
-- **Hochrisiko ab**: Beginn der Hochrisikozone. Bei Wald, Ω und Ozon bedeutet ein niedrigerer Wert mehr Belastung.
-- **ppm**: Teile pro Million.
 - **E/MSY**: „Extinctions per Million Species-Years“: Aussterbefälle pro Million Arten und Jahr. 1 E/MSY bedeutet, dass pro Jahr eine von einer Million Arten ausstirbt.
 - **Hintergrundrate**: Natürliches Aussterben ohne Einfluss des Menschen, geschätzt etwa 1 E/MSY.
-- **HANPP**: Human Appropriation of Net Primary Production: Anteil der Pflanzenproduktion, den sich der Mensch aneignet – durch Ernte und indem Landwirtschaft, Forstwirtschaft und Siedlungen das Pflanzenwachstum hemmen.
-- **Nettoprimärproduktion (NPP)**: Biomasse, die Pflanzen durch Fotosynthese aufbauen, abzüglich dessen, was sie selbst für ihre Atmung verbrauchen. Sie ist der Energiezufluss in die Biosphäre.
+- **HANPP**: Human Appropriation of Net Primary Production: die vom Menschen angeeignete Nettoprimärproduktion, in Prozent der NPP, die ohne Menschen vorhanden wäre (ohne Menschen: 0 %).
+- **Nettoprimärproduktion (NPP)**: Biomasse, die Pflanzen durch Fotosynthese aufbauen, abzüglich dessen, was sie selbst veratmen. Energiezufluss in die Biosphäre.
 - **Gattung**: Gruppe nah verwandter Arten mit wahrscheinlich gemeinsamen Vorfahren.
 - **Invasive Art**: Vom Menschen in ein neues Gebiet eingeschleppte Art.
 - **Ökosystemleistung**: Nutzen, den Ökosysteme für das Wohlergehen der Menschen erbringen.
 - **IPBES**: Weltbiodiversitätsrat; bewertet regelmäßig den Zustand der Natur.
 - **EcoRisk**: Indikator, berechnet mit einem globalen Vegetationsmodell; zeigt auch Schäden in Gebieten ohne menschliche Landnutzung.
-- **Tg**: Teragramm = Million Tonnen.
-- **Ω (Aragonit-Sättigung)**: Unter 1 greift das Wasser Kalk an.
-- **AOD**: Optische Aerosoldicke.
-- **DU**: Dobson-Einheit (Ozonmenge).
+- **Grenzwert**: Zahl, ab der der sichere Bereich verlassen ist.
+- **Hochrisiko ab**: Beginn der Hochrisikozone.
+- **Petagramm**: 1 Petagramm = 1 Milliarde Tonnen.
 
 ## Quiz
 
-1. Wie viele der neun planetaren Grenzen sind laut PHC 2026 überschritten? – Antwort: 7. 7 von 9 – bei allen sieben verschlechtert sich der Trend (S. 7, 9).
-2. Welche Grenze liegt im sicheren Bereich? – Antwort: Ozonschicht. Die Ozonschicht hat sich dank Montrealer Protokoll erholt (S. 8, 95).
-3. Wie hoch ist die CO₂-Konzentration aktuell? – Antwort: 426 ppm. 426 ppm – der Grenzwert liegt bei 350 ppm (S. 55–57).
-4. Die Aussterberate liegt bei 100–1000 E/MSY. Wo liegt der Grenzwert? – Antwort: unter 10. Unter 10 E/MSY – das Zehnfache der natürlichen Hintergrundrate (S. 61–62).
+1. Was beschreibt die Integrität der Biosphäre? – Antwort: Vielfalt und Funktionieren allen Lebens an Land, im Süßwasser und im Ozean. Sie beschreibt Vielfalt und Funktionieren des Lebens – die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten (S. 61).
+2. Wie hoch ist die natürliche Hintergrundrate des Aussterbens? – Antwort: etwa 1 E/MSY. Etwa 1 E/MSY: pro Jahr stirbt eine von einer Million Arten aus (S. 62).
+3. Wo liegt der Grenzwert für die Aussterberate? – Antwort: unter 10 E/MSY. Unter 10 E/MSY – das Zehnfache der Hintergrundrate; vorsorglich der untere Wert des Unsicherheitsbereichs 10–100 (S. 61–62).
+4. Wie hoch wird die Aussterberate heute geschätzt? – Antwort: 100–1000 E/MSY. 100–1000 E/MSY – das ist die Hochrisikozone (S. 61–62).
 5. HANPP 21–30 % bedeutet … – Antwort: Von 100 Einheiten Pflanzenenergie beanspruchen wir 21 bis 30. Von je 100 Einheiten Pflanzenenergie, die die Natur ohne Menschen hervorbringen würde, beanspruchen wir 21 bis 30 (S. 63–64).
-6. Welche Maßnahme entlastet Klima, Ozean und Luft zugleich? – Antwort: Ausstieg aus fossilen Brennstoffen. Der Ausstieg aus fossilen Brennstoffen entlastet die Grenzen 1, 6 und 7 (S. 29–30).
-7. Bei welcher Kontrollgröße bedeutet ein NIEDRIGERER Wert mehr Belastung? – Antwort: Verbleibende Waldfläche. Bei Wald, Aragonit-Sättigung Ω und Ozon ist niedriger schlechter.
-8. Was ist heute die wichtigste Quelle ozonabbauender Stoffe? – Antwort: Lachgas. Lachgas (S. 97).
+6. Was ist eine Hauptursache des Artenverlusts? – Antwort: Ausdehnung von Acker- und Weideland in intakte Natur. Hauptursachen: Ausdehnung von Acker- und Weideland, Zerschneidung der Landschaft, Fischerei und Holzeinschlag (S. 64).
+7. Wie viele Nahrungspflanzenarten sind auf Bestäuber angewiesen? – Antwort: mehr als 75 %. Mehr als 75 % – dabei fehlt rund 60 % der Agrarflächen die nötige Vielfalt für Bestäubung (S. 64–65).
+8. Wie viel Prozent der geschätzt 2,2 Millionen Meeresarten sind noch nicht beschrieben? – Antwort: rund 91 %. Rund 91 % – das Leben im Meer ist noch nicht umfassend erfasst (S. 66–67).

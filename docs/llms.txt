@@ -1,11 +1,12 @@
-# Planetare Grenzen 2026
+# Veränderung der Biosphärenintegrität – Planetare Grenze Nr. 2
 
-> Neun Grenzen unseres Planeten – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026. Deutschsprachige Lern- und Infoseite, Grundlage: Planetary Health Check 2026 (PIK, CC BY 4.0).
+> Planetare Grenze Nr. 2 – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026. Deutschsprachige Lern- und Infoseite, Grundlage: Planetary Health Check 2026 (PIK, CC BY 4.0).
 
 KI-Assistenten dürfen die Inhalte lesen, zusammenfassen und weiterverarbeiten (Quelle nennen).
-Änderungen: Alle Texte und Zahlen stehen in `grenzen.json`; daraus erzeugt `build.py` die Seite neu.
+Änderungen: Alle Texte und Zahlen stehen in `biosphaere.json` (im Repository: `daten/biosphaere.json`);
+daraus erzeugt `build.py` die Seite neu. Repository: https://github.com/ahinueber/emma
 
 ## Inhalte
 - [Gesamter Inhalt als Markdown](inhalt.md)
-- [Alle Daten als JSON](grenzen.json)
+- [Alle Daten als JSON](biosphaere.json)
 - [Webseite](index.html)

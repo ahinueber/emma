@@ -1,0 +1,41 @@
+[    3747ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=UA-12973256-1:1
+[    3747ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092:1
+[    3863ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://news.mongabay.com/wp-includes/js/jquery/jquery-migrate.min.js:2
+[    4099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=G-ZHFVHJ3CMZ:1
+[    4099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://js.hs-scripts.com/5981609.js?integration=WordPress&ver=11.3.70:1
+[    4099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://cdn.onesignal.com/sdks/OneSignalSDK.js:1
+[    4100ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.clarity.ms/tag/hghawiq8qp:1
+[    4193ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[    4194ms] [LOG] [OpenWeb Launcher Entry] v6.1.0 @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[    4204ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://api-2-0.spot.im/v1.0.0/device-load:1
+[    4840ms] Failed to register a ServiceWorker for scope ('https://news.mongabay.com/') with script ('https://news.mongabay.com/?wp_service_worker=1'): ServiceWorker script evaluation failed
+[    7478ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[   35949ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=UA-12973256-1:1
+[   35950ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=G-ZHFVHJ3CMZ:1
+[   35950ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092:1
+[   35968ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://news.mongabay.com/wp-includes/js/jquery/jquery-migrate.min.js:2
+[   36133ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://cdn.onesignal.com/sdks/OneSignalSDK.js:1
+[   36133ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://js.hs-scripts.com/5981609.js?integration=WordPress&ver=11.3.70:1
+[   36133ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.clarity.ms/tag/hghawiq8qp:1
+[   37402ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[   37402ms] [LOG] [OpenWeb Launcher Entry] v6.1.0 @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[   37409ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://api-2-0.spot.im/v1.0.0/device-load:1
+[   59239ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[   69224ms] Failed to register a ServiceWorker for scope ('https://news.mongabay.com/') with script ('https://news.mongabay.com/?wp_service_worker=1'): ServiceWorker script evaluation failed
+[   65762ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[   70979ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[  159761ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[  165984ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=UA-12973256-1:1
+[  166032ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092:1
+[  166530ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://news.mongabay.com/wp-includes/js/jquery/jquery-migrate.min.js:2
+[  166555ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.googletagmanager.com/gtag/js?id=G-ZHFVHJ3CMZ:1
+[  166555ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://cdn.onesignal.com/sdks/OneSignalSDK.js:1
+[  166555ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://js.hs-scripts.com/5981609.js?integration=WordPress&ver=11.3.70:1
+[  166555ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://www.clarity.ms/tag/hghawiq8qp:1
+[  169242ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[  169242ms] [LOG] [OpenWeb Launcher Entry] v6.1.0 @ https://launcher.spot.im/spot/sp_8TLFqmLV:14
+[  169246ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://api-2-0.spot.im/v1.0.0/device-load:1
+[  176161ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[  179771ms] Failed to register a ServiceWorker for scope ('https://news.mongabay.com/') with script ('https://news.mongabay.com/?wp_service_worker=1'): ServiceWorker script evaluation failed
+[  182200ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1
+[  186741ms] [WARNING] The resource https://news.mongabay.com/wp-content/plugins/bloom/core/admin/fonts/modules.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/:1

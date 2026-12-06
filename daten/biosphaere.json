@@ -1,0 +1,423 @@
+{
+  "titel": "Veränderung der Biosphärenintegrität",
+  "titel_en": "Change in Biosphere Integrity",
+  "untertitel": "Planetare Grenze Nr. 2 – interaktiv erklärt, auf Grundlage des Planetary Health Check 2026",
+  "stand": "2026-12-06",
+  "status": "stark überschritten",
+  "trend": "verschlechtert sich",
+  "seiten": "PHC 2026, S. 61–67",
+  "quelle": {
+    "text": "Caesar, L., Sakschewski, B. et al. (2026): Planetary Health Check 2026. A Scientific Assessment of the State of Our Planet. Planetary Boundaries Science Lab, Potsdam-Institut für Klimafolgenforschung (PIK).",
+    "doi": "10.48485/pik.2026.25",
+    "lizenz": "CC BY 4.0",
+    "hinweis": "„S. …“ = Seite im Bericht."
+  },
+  "kontrollgroessen": [
+    {
+      "id": "aussterberate",
+      "name": "Genetische Vielfalt: Aussterberate",
+      "einheit": "E/MSY",
+      "richtung": "höher = schlechter",
+      "aktuell": "100–1000 E/MSY",
+      "grenzwert": "10 E/MSY",
+      "hochrisiko": "100 E/MSY",
+      "referenz": "1 E/MSY (natürliche Hintergrundrate)",
+      "skala": {
+        "punkte": [
+          1,
+          10,
+          100,
+          1000
+        ],
+        "aktuell": [
+          100,
+          1000
+        ],
+        "log": true
+      },
+      "seiten": "S. 61–62, 107"
+    },
+    {
+      "id": "hanpp",
+      "name": "Funktionale Integrität: HANPP (Anteil der natürlichen Pflanzenproduktion, den sich der Mensch aneignet)",
+      "einheit": "%",
+      "richtung": "höher = schlechter",
+      "aktuell": "21–30 %",
+      "grenzwert": "10 % (vorläufig)",
+      "hochrisiko": "20 %",
+      "referenz": "0 % (ohne Menschen)",
+      "skala": {
+        "punkte": [
+          0,
+          10,
+          20,
+          40
+        ],
+        "aktuell": [
+          21,
+          30
+        ]
+      },
+      "seiten": "S. 61, 63, 107"
+    }
+  ],
+  "worum": {
+    "text": [
+      "Die Biosphäre umfasst alles Leben an Land, im Süßwasser und im Ozean. Ihre Integrität beschreibt die Vielfalt und das Funktionieren dieses Lebens – also die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten.",
+      "Sie hängt von der Zusammensetzung und Vielfalt der Arten und von ihrem Zusammenspiel in Ökosystemen ab. Gemessen wird sie mit zwei Kontrollgrößen: der Aussterberate für die genetische Vielfalt und der HANPP für die funktionale Integrität.",
+      "Die Belastungen wirken oft auf komplexe Weise zusammen; deshalb sind Vorhersagen des künftigen Artenverlusts sehr unsicher."
+    ],
+    "seiten": "PHC S. 7, 61, 64"
+  },
+  "ursachen": [
+    {
+      "art": "Hauptursache",
+      "titel": "Acker- und Weideland",
+      "text": "Rasche Ausdehnung von Acker- und Weideland in intakte Natur."
+    },
+    {
+      "art": "Hauptursache",
+      "titel": "Zerschneidung",
+      "text": "Die Zerschneidung der Landschaft, die dadurch entsteht."
+    },
+    {
+      "art": "Hauptursache",
+      "titel": "Fischerei und Holzeinschlag",
+      "text": "Direkte Ausbeutung von Ökosystemen."
+    },
+    {
+      "art": "Verstärker",
+      "titel": "Klimawandel",
+      "text": "Verstärkt die Belastungen."
+    },
+    {
+      "art": "Verstärker",
+      "titel": "Verschmutzung",
+      "text": "Verstärkt die Belastungen."
+    },
+    {
+      "art": "Verstärker",
+      "titel": "Invasive Arten",
+      "text": "Vom Menschen eingeschleppte Arten verdrängen heimische."
+    },
+    {
+      "art": "Andere Grenzen",
+      "titel": "Dünger",
+      "text": "Überschreitung der Grenze „biogeochemische Kreisläufe“."
+    },
+    {
+      "art": "Andere Grenzen",
+      "titel": "Gifte und Plastik",
+      "text": "Überschreitung der Grenze „neuartige Substanzen“."
+    }
+  ],
+  "daten": {
+    "text": [
+      "Der Grenzwert für die Aussterberate wurde beim Zehnfachen der natürlichen Hintergrundrate festgelegt: weniger als 10 E/MSY. Wo genau der Grenzwert liegen sollte, ist unsicher – der Unsicherheitsbereich reicht von 10 bis 100 E/MSY; vorsorglich wurde der untere Wert gewählt.",
+      "Die aktuelle Aussterberate wird auf 100–1000 E/MSY geschätzt – das ist die Hochrisikozone. Neue Schätzungen zur genetischen Vielfalt gibt es seit dem letzten PHC nicht.",
+      "Die HANPP liegt bei 21–30 % und damit mehr als doppelt so hoch wie der vorläufige Grenzwert von 10 %; ab 20 % beginnt die Hochrisikozone. Der PHC 2026 zeigt erstmals mehrere Datensätze; sie kommen zu unterschiedlichen Werten, liegen aber alle in der Hochrisikozone. Über dem sicheren Wert liegt die HANPP spätestens seit Anfang des 20. Jahrhunderts."
+    ],
+    "seiten": "PHC S. 21, 61–63"
+  },
+  "messung": {
+    "text": [
+      "Die Aussterberate dient vorläufig als Ersatzgröße für den Verlust genetischer Vielfalt. Die Daten stammen vor allem von Wirbeltieren und von ausgewählten Gruppen wirbelloser Landtiere. Eine Auswertung, wie viele ganze Gattungen pro Jahrhundert ausgestorben sind, zeigt: In den letzten 500 Jahren sind mindestens 73 Gattungen von Wirbeltieren verschwunden.",
+      "Die HANPP wird in Petagramm Kohlenstoff pro Jahr gemessen (1 Petagramm = 1 Milliarde Tonnen) und im PHC als Anteil an der natürlichen Pflanzenproduktion angegeben, die es ohne Menschen gäbe.",
+      "Die Datensätze arbeiten mit unterschiedlichen Methoden: Einer beruht allein auf einem Computermodell der Vegetation, andere auf Statistiken über Ernten und Landnutzung, die mit Modellen kombiniert werden. Ein Datensatz liefert niedrigere Werte, vor allem weil er die Entwaldung nicht einrechnet und einen geringeren Bedarf an Weideflächen annimmt. Die Weltkarte der HANPP zeigt Werte für das Jahr 2010."
+    ],
+    "seiten": "PHC S. 62–64, 66"
+  },
+  "hanpp_erklaert": {
+    "npp": "Pflanzen und andere Lebewesen, die Fotosynthese betreiben, bauen Biomasse auf. Einen Teil davon verbrauchen sie selbst für ihre Atmung; was übrig bleibt, ist die Nettoprimärproduktion (NPP). Sie ist der Energiezufluss in die Biosphäre, von dem alle Lebensprozesse abhängen.",
+    "aneignung": "Der Mensch beansprucht davon einen Teil – durch Ernte (Nahrung, Futter, Brennstoff, Fasern) und indem Landwirtschaft, Forstwirtschaft und Siedlungen das Pflanzenwachstum hemmen. Diese Energie fehlt den natürlichen Ökosystemen und beeinträchtigt ihr Funktionieren.",
+    "beispiel": "21–30 % heißt: Von je 100 Einheiten Pflanzenenergie, die die Natur ohne Menschen hervorbringen würde, beanspruchen wir 21 bis 30.",
+    "seiten": "PHC S. 63–64"
+  },
+  "folgen": {
+    "text": [
+      "Die Biosphäre reguliert und beeinflusst die meisten anderen Prozesse des Erdsystems. Sie steuert die Stoffkreisläufe und den Energiehaushalt mit; ändern sich Artenvielfalt, Zusammensetzung von Ökosystemen und das Zusammenspiel der Arten, kann diese Regulierung stark nachlassen.",
+      "Es gibt deutliche Hinweise, dass die Biosphäre Klima und Süßwassersysteme stabilisiert und Kipppunkt-Dynamiken abmildert: Wälder beeinflussen über Verdunstung und Feuchtigkeitsrecycling die Niederschläge in ihrer Region, Feuchtgebiete und Moore speichern langfristig Kohlenstoff. Gehen sie verloren, schwächt das die Pufferwirkung der Biosphäre und kann Kipppunkt-Dynamiken verstärken.",
+      "Außerdem drohen unersetzliche Quellen für Futter, Energie, Materialien und Arzneimittel verloren zu gehen, und die Speicherung von CO₂ nimmt ab, was den Klimawandel beschleunigen könnte."
+    ],
+    "kurz": [
+      "Natur reguliert Kohlenstoff, Wasser, Nährstoffe, Böden und Klima schlechter",
+      "weniger CO₂-Speicherung → Klimawandel könnte sich beschleunigen",
+      "Bestäubung und Schädlingsregulierung gehen verloren"
+    ],
+    "seiten": "PHC S. 7, 41, 64–65"
+  },
+  "forschung": {
+    "text": [
+      "Die beiden Kontrollgrößen erfassen nur ausgewählte Teile der Biosphäre, nicht ihre ganze Vielfalt. Die HANPP misst vor allem den Druck des Menschen; Veränderungen im Funktionieren der Ökosysteme, etwa in der Struktur der Vegetation oder der gespeicherten Biomasse, übersieht sie.",
+      "Deshalb wurde der Indikator EcoRisk entwickelt, berechnet mit einem globalen Vegetationsmodell. Anders als die HANPP zeigt EcoRisk auch Schäden in Gebieten ohne menschliche Landnutzung, etwa in Wüsten und Polargebieten.",
+      "Das Leben im Meer ist noch nicht umfassend erfasst: Die Aussterberaten beruhen vor allem auf Wirbeltieren, im Meer sind aber wirbellose Tiere wie Borstenwürmer, Krebstiere und Stachelhäuter die artenreichsten Gruppen. Auch das Funktionieren des Lebens im Meer fehlt bisher im Rahmenwerk; mögliche künftige Kontrollgrößen sind der Verlust küstennaher Lebensräume wie Mangroven und Seegraswiesen und der Rückgang befischter Bestände.",
+      "EcoRisk, IPBES- und Meeresindikatoren sind noch nicht Teil der offiziellen Bewertung. Der nächste IPBES-Bericht ist für 2028 angekündigt."
+    ],
+    "seiten": "PHC S. 21, 65–67"
+  },
+  "zahlen": [
+    {
+      "wert": 60,
+      "titel": "der Agrarflächen",
+      "text": "fehlt die nötige Vielfalt für Bestäubung und natürliche Schädlingsregulierung.",
+      "seiten": "S. 64–65",
+      "farbe": "hoch",
+      "abschnitt": "folgen"
+    },
+    {
+      "wert": 75,
+      "praefix": "über",
+      "titel": "der Nahrungspflanzenarten",
+      "text": "sind auf Bestäuber angewiesen.",
+      "seiten": "S. 64–65",
+      "farbe": "risiko",
+      "abschnitt": "folgen"
+    },
+    {
+      "wert": 60,
+      "titel": "der eisfreien Landfläche",
+      "text": "überschreiten laut EcoRisk lokale Grenzwerte.",
+      "seiten": "S. 65–66",
+      "farbe": "risiko",
+      "abschnitt": "forschung"
+    },
+    {
+      "wert": 38,
+      "titel": "der eisfreien Landfläche",
+      "text": "haben laut EcoRisk bereits ein hohes Risiko der Schädigung.",
+      "seiten": "S. 65–66",
+      "farbe": "hoch",
+      "abschnitt": "forschung"
+    },
+    {
+      "wert": 25,
+      "praefix": "bis auf",
+      "titel": "des ursprünglichen Zustands",
+      "text": "sinken IPBES-Indikatoren (Bericht 2019).",
+      "seiten": "S. 66",
+      "farbe": "hoch",
+      "abschnitt": "forschung"
+    },
+    {
+      "wert": 91,
+      "titel": "der ~2,2 Mio. Meeresarten",
+      "text": "sind noch nicht wissenschaftlich beschrieben.",
+      "seiten": "S. 66–67",
+      "farbe": "navy",
+      "abschnitt": "forschung"
+    }
+  ],
+  "handlung": [
+    "Ökosysteme schützen und wiederherstellen",
+    "Biodiversitätsrahmen Kunming-Montreal umsetzen",
+    "Meeresschutz: Hochseeabkommen (seit 2026 in Kraft)"
+  ],
+  "handlung_seiten": "PHC S. 29–30, 48, 68, 103",
+  "einordnung": {
+    "text": "Die Biosphäre ist eine von neun planetaren Grenzen. Laut PHC 2026 sind 7 von 9 überschritten – die Biosphäre gehört zu den am stärksten überschrittenen. Sie ist eng mit den anderen Grenzen verknüpft: Landnutzung, Dünger, Klimawandel sowie Gifte und Plastik setzen ihr zu, umgekehrt stabilisiert eine intakte Biosphäre Klima und Wasserkreisläufe.",
+    "seiten": "PHC S. 7, 9",
+    "grenzen": [
+      {
+        "nr": 1,
+        "name": "Klimawandel",
+        "status": "stark"
+      },
+      {
+        "nr": 2,
+        "name": "Biosphäre",
+        "status": "stark"
+      },
+      {
+        "nr": 3,
+        "name": "Landnutzungswandel",
+        "status": "ueberschritten"
+      },
+      {
+        "nr": 4,
+        "name": "Süßwasser",
+        "status": "ueberschritten"
+      },
+      {
+        "nr": 5,
+        "name": "Stickstoff und Phosphor",
+        "status": "stark"
+      },
+      {
+        "nr": 6,
+        "name": "Ozeanversauerung",
+        "status": "ueberschritten"
+      },
+      {
+        "nr": 7,
+        "name": "Aerosole",
+        "status": "regional"
+      },
+      {
+        "nr": 8,
+        "name": "Ozonschicht",
+        "status": "sicher"
+      },
+      {
+        "nr": 9,
+        "name": "Neuartige Substanzen",
+        "status": "stark"
+      }
+    ]
+  },
+  "begriffe": [
+    {
+      "begriff": "E/MSY",
+      "erklaerung": "„Extinctions per Million Species-Years“: Aussterbefälle pro Million Arten und Jahr. 1 E/MSY bedeutet, dass pro Jahr eine von einer Million Arten ausstirbt."
+    },
+    {
+      "begriff": "Hintergrundrate",
+      "erklaerung": "Natürliches Aussterben ohne Einfluss des Menschen, geschätzt etwa 1 E/MSY."
+    },
+    {
+      "begriff": "HANPP",
+      "erklaerung": "Human Appropriation of Net Primary Production: die vom Menschen angeeignete Nettoprimärproduktion, in Prozent der NPP, die ohne Menschen vorhanden wäre (ohne Menschen: 0 %)."
+    },
+    {
+      "begriff": "Nettoprimärproduktion (NPP)",
+      "erklaerung": "Biomasse, die Pflanzen durch Fotosynthese aufbauen, abzüglich dessen, was sie selbst veratmen. Energiezufluss in die Biosphäre."
+    },
+    {
+      "begriff": "Gattung",
+      "erklaerung": "Gruppe nah verwandter Arten mit wahrscheinlich gemeinsamen Vorfahren."
+    },
+    {
+      "begriff": "Invasive Art",
+      "erklaerung": "Vom Menschen in ein neues Gebiet eingeschleppte Art."
+    },
+    {
+      "begriff": "Ökosystemleistung",
+      "erklaerung": "Nutzen, den Ökosysteme für das Wohlergehen der Menschen erbringen."
+    },
+    {
+      "begriff": "IPBES",
+      "erklaerung": "Weltbiodiversitätsrat; bewertet regelmäßig den Zustand der Natur."
+    },
+    {
+      "begriff": "EcoRisk",
+      "erklaerung": "Indikator, berechnet mit einem globalen Vegetationsmodell; zeigt auch Schäden in Gebieten ohne menschliche Landnutzung."
+    },
+    {
+      "begriff": "Grenzwert",
+      "erklaerung": "Zahl, ab der der sichere Bereich verlassen ist."
+    },
+    {
+      "begriff": "Hochrisiko ab",
+      "erklaerung": "Beginn der Hochrisikozone."
+    },
+    {
+      "begriff": "Petagramm",
+      "erklaerung": "1 Petagramm = 1 Milliarde Tonnen."
+    }
+  ],
+  "zeitungsartikel": [
+    {
+      "datei": "bilder/zeitungsartikel-1.png",
+      "titel": "Planetary Health Check 2026: Druck auf planetare Grenzen nimmt zu",
+      "quelle": "Pressemitteilung, Potsdam-Institut für Klimafolgenforschung (PIK), 21.09.2026",
+      "url": "https://www.pik-potsdam.de/de/aktuelles/nachrichten/planetary-health-check-2026-druck-auf-planetare-grenzen-nimmt-zu",
+      "zusammenfassung": "Bei allen sieben überschrittenen Grenzen nimmt die Belastung weiter zu – auch bei der Integrität der Biosphäre. Die Grafik zeigt sie (Nr. 9, „Change in Biosphere Integrity“) mit beiden Kontrollgrößen weit in der Hochrisikozone. Hauptautor Boris Sakschewski warnt: Der Planet könnte einen Teil seiner Fähigkeit verlieren, die Belastungen abzupuffern."
+    },
+    {
+      "datei": "bilder/zeitungsartikel-2.png",
+      "titel": "Earth life support systems are flashing red, warns 2026 Planetary Health Check",
+      "quelle": "Sean Mowbray, Mongabay, 24.09.2026 · Lizenz CC BY-NC-ND 4.0",
+      "url": "https://news.mongabay.com/2026/09/earth-life-support-systems-are-flashing-red-warns-2026-planetary-health-check/",
+      "zusammenfassung": "Englischsprachiger Bericht: Sieben von neun Grenzen sind überschritten und der Druck steigt. Im Interview erklärt Hauptautor Sakschewski, dass die Kohlenstoffsenke an Land stagniert – wahrscheinlich wegen des Klimawandels und des Verlusts an Biosphärenintegrität durch Artenverlust."
+    }
+  ],
+  "quiz": [
+    {
+      "frage": "Was beschreibt die Integrität der Biosphäre?",
+      "antworten": [
+        "Nur die Zahl der Tierarten",
+        "Vielfalt und Funktionieren allen Lebens an Land, im Süßwasser und im Ozean",
+        "Die Temperatur der Erde",
+        "Die Menge an Regen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Sie beschreibt Vielfalt und Funktionieren des Lebens – die Fähigkeit der Ökosysteme, Leben zu tragen und das Erdsystem stabil zu halten (S. 61)."
+    },
+    {
+      "frage": "Wie hoch ist die natürliche Hintergrundrate des Aussterbens?",
+      "antworten": [
+        "etwa 1 E/MSY",
+        "etwa 10 E/MSY",
+        "etwa 100 E/MSY",
+        "etwa 1000 E/MSY"
+      ],
+      "richtig": 0,
+      "erklaerung": "Etwa 1 E/MSY: pro Jahr stirbt eine von einer Million Arten aus (S. 62)."
+    },
+    {
+      "frage": "Wo liegt der Grenzwert für die Aussterberate?",
+      "antworten": [
+        "unter 1 E/MSY",
+        "unter 10 E/MSY",
+        "unter 100 E/MSY",
+        "unter 1000 E/MSY"
+      ],
+      "richtig": 1,
+      "erklaerung": "Unter 10 E/MSY – das Zehnfache der Hintergrundrate; vorsorglich der untere Wert des Unsicherheitsbereichs 10–100 (S. 61–62)."
+    },
+    {
+      "frage": "Wie hoch wird die Aussterberate heute geschätzt?",
+      "antworten": [
+        "1–10 E/MSY",
+        "10–100 E/MSY",
+        "100–1000 E/MSY",
+        "über 10.000 E/MSY"
+      ],
+      "richtig": 2,
+      "erklaerung": "100–1000 E/MSY – das ist die Hochrisikozone (S. 61–62)."
+    },
+    {
+      "frage": "HANPP 21–30 % bedeutet …",
+      "antworten": [
+        "21–30 % aller Arten sind ausgestorben",
+        "Von 100 Einheiten Pflanzenenergie beanspruchen wir 21 bis 30",
+        "21–30 % der Erde sind bebaut",
+        "Der Wald ist um 21–30 % geschrumpft"
+      ],
+      "richtig": 1,
+      "erklaerung": "Von je 100 Einheiten Pflanzenenergie, die die Natur ohne Menschen hervorbringen würde, beanspruchen wir 21 bis 30 (S. 63–64)."
+    },
+    {
+      "frage": "Was ist eine Hauptursache des Artenverlusts?",
+      "antworten": [
+        "Die Ozonschicht",
+        "Ausdehnung von Acker- und Weideland in intakte Natur",
+        "Vulkanausbrüche",
+        "Zu viele Schutzgebiete"
+      ],
+      "richtig": 1,
+      "erklaerung": "Hauptursachen: Ausdehnung von Acker- und Weideland, Zerschneidung der Landschaft, Fischerei und Holzeinschlag (S. 64)."
+    },
+    {
+      "frage": "Wie viele Nahrungspflanzenarten sind auf Bestäuber angewiesen?",
+      "antworten": [
+        "etwa 10 %",
+        "etwa 25 %",
+        "etwa 50 %",
+        "mehr als 75 %"
+      ],
+      "richtig": 3,
+      "erklaerung": "Mehr als 75 % – dabei fehlt rund 60 % der Agrarflächen die nötige Vielfalt für Bestäubung (S. 64–65)."
+    },
+    {
+      "frage": "Wie viel Prozent der geschätzt 2,2 Millionen Meeresarten sind noch nicht beschrieben?",
+      "antworten": [
+        "rund 9 %",
+        "rund 41 %",
+        "rund 71 %",
+        "rund 91 %"
+      ],
+      "richtig": 3,
+      "erklaerung": "Rund 91 % – das Leben im Meer ist noch nicht umfassend erfasst (S. 66–67)."
+    }
+  ]
+}
