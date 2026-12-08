@@ -267,7 +267,7 @@ def seite():
     <a href="#hanpp" class="kennzahl">
       <b>{e(h["aktuell"])}</b>
       <span class="kennzahl-titel">HANPP heute · Grenzwert: {e(h["grenzwert"])}</span>
-      <span class="kennzahl-erklaerung"><strong>HANPP</strong> beschreibt, wie viel der Pflanzenproduktion Menschen nutzen oder durch ihre Landnutzung verhindern.</span>
+      <span class="kennzahl-erklaerung"><strong>HANPP</strong> steht für „Human Appropriation of Net Primary Production“ (vom Menschen angeeignete Nettoprimärproduktion). Gemeint ist der Anteil der Pflanzenproduktion, den Menschen nutzen oder durch Landnutzung verhindern.</span>
     </a>
     <a href="#einordnung" class="kennzahl">
       <b>7 von 9</b>
