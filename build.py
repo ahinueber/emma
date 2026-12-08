@@ -259,9 +259,21 @@ def seite():
   <h1>{e(D["titel"])}</h1>
   <p class="unter"><span class="badge b-stark">{e(D["status"])}</span> Trend: {e(D["trend"])}</p>
   <div class="kennzahlen">
-    <a href="#daten"><b>{e(a["aktuell"])}</b><span>Aussterberate heute – Grenzwert: {e(a["grenzwert"])}</span></a>
-    <a href="#hanpp"><b>{e(h["aktuell"])}</b><span>HANPP heute – Grenzwert: {e(h["grenzwert"])}</span></a>
-    <a href="#einordnung"><b>7 von 9</b><span>planetaren Grenzen überschritten – die Biosphäre stark</span></a>
+    <a href="#daten" class="kennzahl">
+      <b>{e(a["aktuell"])}</b>
+      <span class="kennzahl-titel">Aussterberate heute · Grenzwert: {e(a["grenzwert"])}</span>
+      <span class="kennzahl-erklaerung"><strong>E/MSY</strong> bedeutet „Aussterbefälle pro Million Arten und Jahr“. Der Wert zeigt, wie schnell Arten aussterben.</span>
+    </a>
+    <a href="#hanpp" class="kennzahl">
+      <b>{e(h["aktuell"])}</b>
+      <span class="kennzahl-titel">HANPP heute · Grenzwert: {e(h["grenzwert"])}</span>
+      <span class="kennzahl-erklaerung"><strong>HANPP</strong> beschreibt, wie viel der Pflanzenproduktion Menschen nutzen oder durch ihre Landnutzung verhindern.</span>
+    </a>
+    <a href="#einordnung" class="kennzahl">
+      <b>7 von 9</b>
+      <span class="kennzahl-titel">Planetare Grenzen überschritten</span>
+      <span class="kennzahl-erklaerung"><strong>Biosphäre</strong> bedeutet die Gesamtheit aller Lebensräume der Erde. Ihre Vielfalt und ihr Funktionieren sind wichtig für stabiles Leben auf der Erde.</span>
+    </a>
   </div>
 </section>
 <section id="worum" class="band">
