@@ -6,6 +6,7 @@ Aufruf: python3 build.py   (nur Standardbibliothek)
 """
 import json
 import math
+import re
 import shutil
 from html import escape as e
 from pathlib import Path
