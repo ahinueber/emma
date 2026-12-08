@@ -15,6 +15,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 D = json.loads((ROOT / "daten/biosphaere.json").read_text(encoding="utf-8"))
 K = {k["id"]: k for k in D["kontrollgroessen"]}
+ERKLAERT = set()
 
 STATUS_KURZ = {"sicher": "im sicheren Bereich", "regional": "global sicher, regional überschritten",
                "ueberschritten": "überschritten", "stark": "stark überschritten"}
@@ -30,11 +31,16 @@ def erklaerte_begriffe(text):
     for b in sorted(D["begriffe"], key=lambda x: len(x["begriff"]), reverse=True):
         term = e(b["begriff"])
         definition = e(b["erklaerung"])
-        out = re.sub(
-            r"(?<![\w-])(" + re.escape(term) + r")(?![\w-])",
-            lambda m: m.group(1) + f' <span class="kurzdefinition">({definition})</span>',
-            out, count=1, flags=re.IGNORECASE
-        )
+        if b["begriff"] not in ERKLAERT:
+            pattern = r"(?<![\w-])(" + re.escape(term) + r")(?![\w-])"
+            updated, count = re.subn(
+                pattern,
+                lambda m: m.group(1) + f' <span class="kurzdefinition">({definition})</span>',
+                out, count=1, flags=re.IGNORECASE
+            )
+            if count:
+                out = updated
+                ERKLAERT.add(b["begriff"])
     return out
 
 
@@ -358,6 +364,8 @@ def markdown():
     L += [f'- {g["nr"]} {g["name"]}: {STATUS_KURZ[g["status"]]}' for g in D["einordnung"]["grenzen"]]
     L += ["", "## Presseartikel (als Foto auf der Webseite)", ""]
     L += [f'- **{a["titel"]}** – {a["quelle"]} – {a["url"]}\n  {a["zusammenfassung"]}' for a in D["zeitungsartikel"]]
+    b = D["geheimdienstbericht"]
+    L += ["", "## Britische Sicherheitsanalyse", "", f'**{b["schlagzeile"]}** – {b["quelle"]}', "", b["zusammenfassung"], "", b["hinweis"], "", f'Guardian: {b["artikel_url"]}', f'Offizieller Regierungsbericht: {b["bericht_url"]}']
     L += ["", "## Begriffe", ""] + [f'- **{b["begriff"]}**: {b["erklaerung"]}' for b in D["begriffe"]]
     L += ["", "## Quiz", ""]
     L += [f'{i + 1}. {qq["frage"]} – Antwort: {qq["antworten"][qq["richtig"]]}. {qq["erklaerung"]}' for i, qq in enumerate(D["quiz"])]
