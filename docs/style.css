@@ -211,3 +211,7 @@ dialog img{max-width:95vw;max-height:90vh;display:block}
 .frage.richtig .quiz-feedback{background:#eef7ee;}
 .abschnitt-intro{max-width:55rem;color:var(--muted);}
 @media(max-width:600px){.ursache img{height:180px}.bericht-links{flex-direction:column;}}
+
+.kurzdefinition{font-size:.88em;font-weight:400;color:var(--muted);}
+.fachbegriff{font-weight:700;}
+.fachbegriff-hilfe{font-size:.84em;font-weight:400;color:var(--muted);}
