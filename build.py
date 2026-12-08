@@ -103,16 +103,14 @@ def emsy_chart():
 
 
 def hanpp_waffel():
-    def cls(i):
-        return "w-sicher" if i < 10 else "w-risiko" if i < 20 else "w-hoch" if i < 21 else "w-unsicher" if i < 30 else "w-natur"
-    cells = "".join(f'<span class="{cls(i)}"></span>' for i in range(100))
     h = D["hanpp_erklaert"]
-    return f'''<p class="hanpp-einstieg"><b>Einfach gesagt:</b> HANPP zeigt, wie viel der Pflanzenproduktion der Mensch für Nahrung, Futter, Holz und Energie nutzt – oder durch seine Landnutzung verhindert. Je höher der Wert, desto weniger Pflanzenenergie bleibt den natürlichen Ökosystemen.</p>
-<div class="waffel-box"><div class="waffel" role="img" aria-label="100 Kästchen stehen für die natürliche Pflanzenproduktion; der Mensch beansprucht davon 21 bis 30">{cells}</div>
-<ul class="legende klein"><li><span class="w-sicher"></span>bis 10 = sicherer Grenzwert</li><li><span class="w-risiko"></span>10–20 = zunehmendes Risiko</li><li><span class="w-hoch"></span>ab 20 = Hochrisiko</li><li><span class="w-unsicher"></span>21–30 = heutige Schätzspanne</li><li><span class="w-natur"></span>nicht vom Menschen beansprucht</li></ul></div>
-<label class="regler">Beispielwert verändern: <input type="range" min="0" max="40" value="25" id="hanpp-regler"> <output id="hanpp-wert">25 %</output></label>
-<p id="hanpp-text" class="klein" aria-live="polite">Bei 25 % beansprucht der Mensch 25 von 100 Einheiten der natürlichen Pflanzenproduktion.</p>
-<details><summary>Was bedeuten NPP und Aneignung genau?</summary><p><b>Nettoprimärproduktion (NPP):</b> {e(h["npp"])}</p><p><b>Aneignung:</b> {e(h["aneignung"])}</p><p><b>Beispiel:</b> {e(h["beispiel"])}{seite_(h["seiten"])}</p></details>'''
+    return f'''<p class="hanpp-einstieg"><b>Einfach erklärt:</b> Von 100 Einheiten Pflanzenenergie beansprucht der Mensch etwa 21 bis 30 – zum Beispiel für Nahrung, Futter und Holz. Dieser Anteil fehlt den natürlichen Ökosystemen.</p>
+<div class="hanpp-einfach" role="img" aria-label="Von 100 Einheiten Pflanzenenergie beansprucht der Mensch etwa 21 bis 30 Einheiten. Etwa 70 bis 79 Einheiten bleiben nicht vom Menschen beansprucht.">
+  <div class="hanpp-balken"><span class="hanpp-mensch"></span><span class="hanpp-natur"></span></div>
+  <div class="hanpp-labels"><span><b>21–30</b> Einheiten: Mensch</span><span><b>70–79</b> Einheiten: nicht beansprucht</span></div>
+</div>
+<p class="klein hanpp-merksatz">Merke: Ungefähr ein Viertel der möglichen Pflanzenproduktion wird vom Menschen beansprucht.</p>
+<details><summary>Was bedeutet HANPP genau?</summary><p><b>Nettoprimärproduktion (NPP):</b> {e(h["npp"])}</p><p><b>Aneignung:</b> {e(h["aneignung"])}</p><p><b>Beispiel:</b> {e(h["beispiel"])}{seite_(h["seiten"])}</p></details>'''
 
 
 def zahlen(abschnitt):
