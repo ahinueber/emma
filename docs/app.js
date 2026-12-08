@@ -30,19 +30,6 @@ $$('[data-art]').forEach(b => b.tagName === 'BUTTON' && b.addEventListener('clic
   $$('.ursache').forEach(u => u.classList.toggle('versteckt', art !== 'alle' && u.dataset.art !== art));
 }));
 
-// HANPP-Regler
-const regler = $('#hanpp-regler');
-regler.addEventListener('input', () => {
-  const v = +regler.value;
-  $('#hanpp-wert').textContent = v + ' %';
-  $$('.waffel span').forEach((c, i) => {
-    c.className = i >= v ? 'w-natur' : i < 10 ? 'w-sicher' : i < 20 ? 'w-risiko' : 'w-hoch';
-  });
-  $('#hanpp-text').textContent = v <= 10 ? `${v} von 100: im sicheren Bereich (Grenzwert 10 %).`
-    : v < 20 ? `${v} von 100: Grenze überschritten, Zone zunehmenden Risikos.`
-    : `${v} von 100: Hochrisikozone (ab 20 %). Heute liegen wir bei 21–30 %.`;
-});
-
 // Quiz: sofortige Rückmeldung nach jeder Auswahl
 const form = $('#quiz-form');
 form.addEventListener('change', ev => {
