@@ -78,27 +78,27 @@
       "bildquelle": "Lynn Betts / USDA NRCS",
       "bildlizenz": "Public Domain (USA)",
       "bildlink": "https://commons.wikimedia.org/wiki/File:Runoff_of_soil_%26_fertilizer.jpg",
-      "bild_alt": "Landwirtschaftliche Fläche mit Wasser- und Düngerabfluss"
+      "bild_alt": "Wasser spült Boden und Dünger von einem ungeschützten Feld"
     },
     {
       "art": "Hauptursache",
       "titel": "Zerschneidung",
       "text": "Die Zerschneidung der Landschaft, die dadurch entsteht.",
-      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Wildlife_overpass_in_Singapore.jpeg?width=900",
-      "bildquelle": "Benjamin P. Y-H. Lee",
-      "bildlizenz": "CC BY 4.0",
-      "bildlink": "https://commons.wikimedia.org/wiki/File:Wildlife_overpass_in_Singapore.jpeg",
-      "bild_alt": "Grüne Wildtierbrücke über eine mehrspurige Straße"
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/ForestRoadMiningDSC_7785.jpg?width=900",
+      "bildquelle": "T. R. Shankar Raman",
+      "bildlizenz": "CC BY-SA 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:ForestRoadMiningDSC_7785.jpg",
+      "bild_alt": "Eine Straße durchschneidet Wald und Lebensräume"
     },
     {
       "art": "Hauptursache",
       "titel": "Fischerei und Holzeinschlag",
       "text": "Direkte Ausbeutung von Ökosystemen.",
-      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_Industry.jpg?width=900",
-      "bildquelle": "Candice Kim und Stephen Ng",
-      "bildlizenz": "CC BY-SA 3.0",
-      "bildlink": "https://commons.wikimedia.org/wiki/File:Fishing_Industry.jpg",
-      "bild_alt": "Fischereischiff als Beispiel für die Nutzung von Meeresressourcen"
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_trawler_anchored_at_Cox%27s_Bazar_beach%2C_Bangladesh.jpg?width=900",
+      "bildquelle": "Tanvir Rahat",
+      "bildlizenz": "CC BY-SA 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Fishing_trawler_anchored_at_Cox%27s_Bazar_beach,_Bangladesh.jpg",
+      "bild_alt": "Fischereischiff an der Küste"
     },
     {
       "art": "Verstärker",
@@ -108,7 +108,7 @@
       "bildquelle": "Gannu03",
       "bildlizenz": "CC BY-SA 4.0",
       "bildlink": "https://commons.wikimedia.org/wiki/File:Dry_land_(cracked).jpg",
-      "bild_alt": "Aufgerissener, trockener Boden als mögliches Klimafolgenbild"
+      "bild_alt": "Aufgerissener, trockener Boden als Beispiel für Dürre"
     },
     {
       "art": "Verstärker",
@@ -144,11 +144,11 @@
       "art": "Andere Grenzen",
       "titel": "Gifte und Plastik",
       "text": "Überschreitung der Grenze „neuartige Substanzen“.",
-      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Deforestation_of_Rainforest.jpg?width=900",
-      "bildquelle": "Daniele Gidsicki",
-      "bildlizenz": "CC BY 2.0",
-      "bildlink": "https://commons.wikimedia.org/wiki/File:Deforestation_of_Rainforest.jpg",
-      "bild_alt": "Abgeholzter tropischer Regenwald"
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Charcoal_production_leads_to_deforestation.jpg?width=900",
+      "bildquelle": "Lilianneche",
+      "bildlizenz": "CC BY-SA 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Charcoal_production_leads_to_deforestation.jpg",
+      "bild_alt": "Abholzung von Wald zur Holzkohleproduktion"
     }
   ],
   "daten": {
