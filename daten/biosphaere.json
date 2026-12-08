@@ -73,42 +73,82 @@
     {
       "art": "Hauptursache",
       "titel": "Acker- und Weideland",
-      "text": "Rasche Ausdehnung von Acker- und Weideland in intakte Natur."
+      "text": "Rasche Ausdehnung von Acker- und Weideland in intakte Natur.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Runoff_of_soil_%26_fertilizer.jpg?width=900",
+      "bildquelle": "Lynn Betts / USDA NRCS",
+      "bildlizenz": "Public Domain (USA)",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Runoff_of_soil_%26_fertilizer.jpg",
+      "bild_alt": "Landwirtschaftliche Fläche mit Wasser- und Düngerabfluss"
     },
     {
       "art": "Hauptursache",
       "titel": "Zerschneidung",
-      "text": "Die Zerschneidung der Landschaft, die dadurch entsteht."
+      "text": "Die Zerschneidung der Landschaft, die dadurch entsteht.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Wildlife_overpass_in_Singapore.jpeg?width=900",
+      "bildquelle": "Benjamin P. Y-H. Lee",
+      "bildlizenz": "CC BY 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Wildlife_overpass_in_Singapore.jpeg",
+      "bild_alt": "Grüne Wildtierbrücke über eine mehrspurige Straße"
     },
     {
       "art": "Hauptursache",
       "titel": "Fischerei und Holzeinschlag",
-      "text": "Direkte Ausbeutung von Ökosystemen."
+      "text": "Direkte Ausbeutung von Ökosystemen.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_Industry.jpg?width=900",
+      "bildquelle": "Candice Kim und Stephen Ng",
+      "bildlizenz": "CC BY-SA 3.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Fishing_Industry.jpg",
+      "bild_alt": "Fischereischiff als Beispiel für die Nutzung von Meeresressourcen"
     },
     {
       "art": "Verstärker",
       "titel": "Klimawandel",
-      "text": "Verstärkt die Belastungen."
+      "text": "Verstärkt die Belastungen.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Dry_land_%28cracked%29.jpg?width=900",
+      "bildquelle": "Gannu03",
+      "bildlizenz": "CC BY-SA 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Dry_land_(cracked).jpg",
+      "bild_alt": "Aufgerissener, trockener Boden als mögliches Klimafolgenbild"
     },
     {
       "art": "Verstärker",
       "titel": "Verschmutzung",
-      "text": "Verstärkt die Belastungen."
+      "text": "Verstärkt die Belastungen.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Plastic_waste_in_river.jpg?width=900",
+      "bildquelle": "Goldenwabbit",
+      "bildlizenz": "CC BY 4.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Plastic_waste_in_river.jpg",
+      "bild_alt": "Plastikabfälle in einem Fluss"
     },
     {
       "art": "Verstärker",
       "titel": "Invasive Arten",
-      "text": "Vom Menschen eingeschleppte Arten verdrängen heimische."
+      "text": "Vom Menschen eingeschleppte Arten verdrängen heimische.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant_hogweed.JPG?width=900",
+      "bildquelle": "Natubico",
+      "bildlizenz": "CC BY-SA 3.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Giant_hogweed.JPG",
+      "bild_alt": "Riesen-Bärenklau als Beispiel für eine invasive Pflanzenart"
     },
     {
       "art": "Andere Grenzen",
       "titel": "Dünger",
-      "text": "Überschreitung der Grenze „biogeochemische Kreisläufe“."
+      "text": "Überschreitung der Grenze „biogeochemische Kreisläufe“.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Runoff_of_soil_%26_fertilizer.jpg?width=900",
+      "bildquelle": "Lynn Betts / USDA NRCS",
+      "bildlizenz": "Public Domain (USA)",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Runoff_of_soil_%26_fertilizer.jpg",
+      "bild_alt": "Dünger und Boden werden von einem Feld abgeschwemmt"
     },
     {
       "art": "Andere Grenzen",
       "titel": "Gifte und Plastik",
-      "text": "Überschreitung der Grenze „neuartige Substanzen“."
+      "text": "Überschreitung der Grenze „neuartige Substanzen“.",
+      "bild": "https://commons.wikimedia.org/wiki/Special:FilePath/Deforestation_of_Rainforest.jpg?width=900",
+      "bildquelle": "Daniele Gidsicki",
+      "bildlizenz": "CC BY 2.0",
+      "bildlink": "https://commons.wikimedia.org/wiki/File:Deforestation_of_Rainforest.jpg",
+      "bild_alt": "Abgeholzter tropischer Regenwald"
     }
   ],
   "daten": {
@@ -419,5 +459,21 @@
       "richtig": 3,
       "erklaerung": "Rund 91 % – das Leben im Meer ist noch nicht umfassend erfasst (S. 66–67)."
     }
-  ]
+  ],
+  "geheimdienstbericht": {
+    "schlagzeile": "Biodiversitätsverlust bedroht die nationale Sicherheit – warnen britische Geheimdienstchefs",
+    "autor": "Fiona Harvey, Umweltredakteurin",
+    "quelle": "The Guardian · 20. Januar 2026",
+    "artikel_url": "https://www.theguardian.com/environment/2026/jan/20/biodiversity-collapse-threatens-uk-security-intelligence-chiefs-warn",
+    "berichtstitel": "Nature security assessment on global biodiversity loss, ecosystem collapse and national security",
+    "bericht_url": "https://www.gov.uk/government/publications/nature-security-assessment-on-global-biodiversity-loss-ecosystem-collapse-and-national-security/national-security-assessment-on-global-ecosystems-accessible-version",
+    "herausgeber": "Department for Environment, Food & Rural Affairs (DEFRA), Vereinigtes Königreich",
+    "zusammenfassung": "Der Guardian berichtet über eine britische Sicherheitsanalyse, nach der der weltweite Verlust der biologischen Vielfalt und der Zusammenbruch wichtiger Ökosysteme auch die Sicherheit und Versorgung des Vereinigten Königreichs gefährden können. Genannt werden Risiken für Lebensmittel, Wasser, Gesundheit und internationale Stabilität.",
+    "kernaussagen": [
+      "Wenn wichtige Ökosysteme stark geschädigt werden, können Ernten sinken und Wasser knapper werden.",
+      "Probleme bei Nahrung und Wasser können wirtschaftliche Unsicherheit, Migration und Konflikte verstärken.",
+      "Die Analyse nennt unter anderem den Amazonas, das Kongobecken, boreale Wälder, den Himalaya sowie Korallenriffe und Mangroven in Südostasien als besonders wichtige Ökosystemregionen."
+    ],
+    "hinweis": "Wichtig: Es handelt sich nicht um eine geheime Zeitung. Der Guardian berichtet, dass das Joint Intelligence Committee an der Einschätzung beteiligt war. Die 14-seitige Sicherheitsanalyse wurde am 20. Januar 2026 von der britischen Regierung öffentlich veröffentlicht."
+  }
 }
