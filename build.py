@@ -23,9 +23,23 @@ def seite_(s):
     return f' <span class="seite">{e(s)}</span>'
 
 
+def erklaerte_begriffe(text):
+    """Ergänzt bei der ersten Erwähnung kurze, direkt sichtbare Definitionen."""
+    out = e(text)
+    for b in sorted(D["begriffe"], key=lambda x: len(x["begriff"]), reverse=True):
+        term = e(b["begriff"])
+        definition = e(b["erklaerung"])
+        out = re.sub(
+            r"(?<![\\w-])(" + re.escape(term) + r")(?![\\w-])",
+            lambda m: m.group(1) + f' <span class="kurzdefinition">({definition})</span>',
+            out, count=1, flags=re.IGNORECASE
+        )
+    return out
+
+
 def absaetze(block):
     t = block["text"]
-    return "".join(f"<p>{e(x)}{seite_(block['seiten']) if i == len(t) - 1 else ''}</p>" for i, x in enumerate(t))
+    return "".join(f"<p>{erklaerte_begriffe(x)}{seite_(block['seiten']) if i == len(t) - 1 else ''}</p>" for i, x in enumerate(t))
 
 
 def skala_pos(sk, v):
@@ -86,11 +100,12 @@ def hanpp_waffel():
         return "w-sicher" if i < 10 else "w-risiko" if i < 20 else "w-hoch" if i < 21 else "w-unsicher" if i < 30 else "w-natur"
     cells = "".join(f'<span class="{cls(i)}"></span>' for i in range(100))
     h = D["hanpp_erklaert"]
-    return f'''<div class="waffel-box"><div class="waffel" role="img" aria-label="100 Kästchen = natürliche Pflanzenproduktion; der Mensch beansprucht 21 bis 30 davon">{cells}</div>
-<ul class="legende klein"><li><span class="w-sicher"></span>bis 10 = Grenzwert</li><li><span class="w-risiko"></span>10–20 = zunehmendes Risiko</li><li><span class="w-hoch"></span>ab 20 = Hochrisiko (heute mind. 21)</li><li><span class="w-unsicher"></span>21–30 = Spanne der Datensätze</li><li><span class="w-natur"></span>bleibt der Natur</li></ul></div>
-<label class="regler">Ausprobieren: Wie viel beanspruchen wir? <input type="range" min="0" max="40" value="25" id="hanpp-regler"> <output id="hanpp-wert">25 %</output></label>
-<p id="hanpp-text" class="klein" aria-live="polite"></p>
-<details><summary>Begriff erklärt: HANPP</summary><p><b>Nettoprimärproduktion (NPP):</b> {e(h["npp"])}</p><p><b>Aneignung:</b> {e(h["aneignung"])}</p><p><b>Beispiel:</b> {e(h["beispiel"])}{seite_(h["seiten"])}</p></details>'''
+    return f'''<p class="hanpp-einstieg"><b>Einfach gesagt:</b> HANPP zeigt, wie viel der Pflanzenproduktion der Mensch für Nahrung, Futter, Holz und Energie nutzt – oder durch seine Landnutzung verhindert. Je höher der Wert, desto weniger Pflanzenenergie bleibt den natürlichen Ökosystemen.</p>
+<div class="waffel-box"><div class="waffel" role="img" aria-label="100 Kästchen stehen für die natürliche Pflanzenproduktion; der Mensch beansprucht davon 21 bis 30">{cells}</div>
+<ul class="legende klein"><li><span class="w-sicher"></span>bis 10 = sicherer Grenzwert</li><li><span class="w-risiko"></span>10–20 = zunehmendes Risiko</li><li><span class="w-hoch"></span>ab 20 = Hochrisiko</li><li><span class="w-unsicher"></span>21–30 = heutige Schätzspanne</li><li><span class="w-natur"></span>nicht vom Menschen beansprucht</li></ul></div>
+<label class="regler">Beispielwert verändern: <input type="range" min="0" max="40" value="25" id="hanpp-regler"> <output id="hanpp-wert">25 %</output></label>
+<p id="hanpp-text" class="klein" aria-live="polite">Bei 25 % beansprucht der Mensch 25 von 100 Einheiten der natürlichen Pflanzenproduktion.</p>
+<details><summary>Was bedeuten NPP und Aneignung genau?</summary><p><b>Nettoprimärproduktion (NPP):</b> {e(h["npp"])}</p><p><b>Aneignung:</b> {e(h["aneignung"])}</p><p><b>Beispiel:</b> {e(h["beispiel"])}{seite_(h["seiten"])}</p></details>'''
 
 
 def zahlen(abschnitt):
@@ -109,7 +124,12 @@ def ursachen():
     arten = list(dict.fromkeys(u["art"] for u in D["ursachen"]))
     btns = '<button type="button" data-art="alle" aria-pressed="true">Alle</button>' + "".join(
         f'<button type="button" data-art="{e(a)}" aria-pressed="false">{e(a)}</button>' for a in arten)
-    karten = "".join(f'<div class="ursache u-{arten.index(u["art"])}" data-art="{e(u["art"])}"><small>{e(u["art"])}</small><b>{e(u["titel"])}</b><p>{e(u["text"])}</p></div>' for u in D["ursachen"])
+    karten = "".join(
+        f'<article class="ursache u-{arten.index(u["art"])}" data-art="{e(u["art"])}">'
+        f'<img src="{e(u["bild"])}" alt="{e(u["bild_alt"])}" loading="lazy">'
+        f'<div class="ursache-inhalt"><small>{e(u["art"])}</small><b>{e(u["titel"])}</b><p>{e(u["text"])}</p>'
+        f'<p class="bildnachweis">Foto: <a href="{e(u["bildlink"])}" target="_blank" rel="noopener">{e(u["bildquelle"])}</a> · {e(u["bildlizenz"])}</p></div></article>'
+        for u in D["ursachen"])
     return f'''<h3>Woher kommt die Belastung?</h3>
 <div class="filter" role="group" aria-label="Ursachen filtern">{btns}</div>
 <div class="ursachen">{karten}</div>'''
@@ -156,10 +176,37 @@ def quiz():
     qs = []
     for i, q in enumerate(D["quiz"]):
         opts = "".join(f'<label><input type="radio" name="q{i}" value="{j}"> {e(a)}</label>' for j, a in enumerate(q["antworten"]))
-        qs.append(f'<fieldset class="frage" data-richtig="{q["richtig"]}"><legend>{i + 1}. {e(q["frage"])}</legend>{opts}<p class="aufloesung" hidden>{e(q["erklaerung"])}</p></fieldset>')
+        richtige_antwort = e(q["antworten"][q["richtig"]])
+        qs.append(f'<fieldset class="frage" data-richtig="{q["richtig"]}" data-richtige-antwort="{richtige_antwort}"><legend>{i + 1}. {e(q["frage"])}</legend>{opts}<p class="quiz-feedback" aria-live="polite" hidden></p><p class="aufloesung" hidden>{e(q["erklaerung"])}</p></fieldset>')
     return f'''<form id="quiz-form">{"".join(qs)}
 <p class="quiz-aktionen"><button type="submit">Auswerten</button> <button type="reset">Neu starten</button> <output id="quiz-ergebnis" aria-live="polite"></output></p></form>'''
 
+
+def messung():
+    m = D["messung"]
+    return f'''<div class="messmethoden">
+  <article class="messkarte"><span class="messnummer">01</span><h3>Aussterberate</h3><b class="messwert">E/MSY</b><p>Sie zählt, wie viele Arten pro Million Arten und Jahr aussterben. Als Datengrundlage dienen vor allem Beobachtungen zu Wirbeltieren und ausgewählten wirbellosen Tieren.</p></article>
+  <article class="messkarte"><span class="messnummer">02</span><h3>HANPP</h3><b class="messwert">Prozent der NPP</b><p>Verglichen wird die Pflanzenproduktion, die es ohne Menschen gäbe, mit dem Anteil, den Menschen nutzen oder durch Landnutzung verhindern.</p></article>
+  <article class="messkarte"><span class="messnummer">03</span><h3>Modelle und Statistiken</h3><b class="messwert">Mehrere Datensätze</b><p>Forschende verbinden Computermodelle mit Angaben zu Ernten und Landnutzung. Unterschiedliche Methoden erklären, warum die Ergebnisse als Spanne angegeben werden.</p></article>
+</div>
+<details class="mess-details"><summary>Methoden und Unsicherheiten ausführlich nachlesen</summary><div class="text">{absaetze(m)}</div></details>'''
+
+
+def sicherheitsbericht():
+    b = D["geheimdienstbericht"]
+    punkte = "".join(f"<li>{e(x)}</li>" for x in b["kernaussagen"])
+    return f'''<article class="sicherheitsbericht">
+  <p class="dachzeile">Internationale Perspektive · Großbritannien</p>
+  <p class="zeitungslabel">THE GUARDIAN · {e(b["quelle"])}</p>
+  <h3>{e(b["schlagzeile"])}</h3>
+  <p class="autor">{e(b["autor"])}</p>
+  <p>{e(b["zusammenfassung"])}</p>
+  <h4>Was steht in der Regierungsanalyse?</h4>
+  <ul>{punkte}</ul>
+  <p class="hinweis">{e(b["hinweis"])}</p>
+  <div class="bericht-links"><a href="{e(b["artikel_url"])}" target="_blank" rel="noopener">Zeitungsartikel im Guardian lesen</a>
+  <a href="{e(b["bericht_url"])}" target="_blank" rel="noopener">Offiziellen Regierungsbericht vollständig lesen</a></div>
+</article>'''
 
 NAV = [("start", "Start"), ("worum", "Worum geht es?"), ("daten", "Die Daten"), ("messung", "Messung"), ("folgen", "Folgen"),
        ("forschung", "Forschung"), ("handeln", "Handeln"), ("einordnung", "Einordnung"), ("presse", "Presse"),
@@ -227,7 +274,8 @@ def seite():
 </section>
 <section id="messung" class="band">
   <h2>Wie wird gemessen?</h2>
-  <div class="text">{absaetze(D["messung"])}</div>
+  <p class="abschnitt-intro">Zwei Kontrollgrößen zeigen unterschiedliche Seiten der Biosphäre. Die wichtigsten Methoden im Überblick:</p>
+  {messung()}
 </section>
 <section id="folgen">
   <h2>Welche Folgen hat das?</h2>
@@ -252,8 +300,10 @@ def seite():
   <p class="klein">Je weiter ein Segment über den grünen Kreis hinausragt, desto stärker ist die Grenze überschritten (schematisch).</p></div></div>
 </section>
 <section id="presse">
-  <h2>In der Presse</h2>
-  <p>Zwei Artikel zum Planetary Health Check 2026 (als Foto). Zum Vergrößern anklicken.</p>
+  <h2>In der Presse und in der Politik</h2>
+  <p>Wie wird der Verlust der Natur außerhalb der Wissenschaft eingeordnet?</p>
+  {sicherheitsbericht()}
+  <h3 class="presse-weitere">Weitere Berichte zum Planetary Health Check 2026</h3>
   <div class="zwei">{presse()}</div>
 </section>
 <section id="quiz" class="band"><h2>Teste dein Wissen</h2>{quiz()}</section>
