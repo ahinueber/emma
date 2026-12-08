@@ -31,7 +31,7 @@ def erklaerte_begriffe(text):
         term = e(b["begriff"])
         definition = e(b["erklaerung"])
         out = re.sub(
-            r"(?<![\\w-])(" + re.escape(term) + r")(?![\\w-])",
+            r"(?<![\w-])(" + re.escape(term) + r")(?![\w-])",
             lambda m: m.group(1) + f' <span class="kurzdefinition">({definition})</span>',
             out, count=1, flags=re.IGNORECASE
         )
