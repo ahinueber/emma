@@ -43,8 +43,21 @@ regler.addEventListener('input', () => {
     : `${v} von 100: Hochrisikozone (ab 20 %). Heute liegen wir bei 21–30 %.`;
 });
 
-// Quiz
+// Quiz: sofortige Rückmeldung nach jeder Auswahl
 const form = $('#quiz-form');
+form.addEventListener('change', ev => {
+  if (!ev.target.matches('input[type="radio"]')) return;
+  const f = ev.target.closest('.frage');
+  const ok = ev.target.value === f.dataset.richtig;
+  f.classList.toggle('richtig', ok);
+  f.classList.toggle('falsch', !ok);
+  const feedback = $('.quiz-feedback', f);
+  feedback.hidden = false;
+  feedback.textContent = ok
+    ? 'Richtig! ' + $('.aufloesung', f).textContent
+    : 'Noch nicht richtig. Richtige Antwort: ' + f.dataset.richtigeAntwort + '. ' + $('.aufloesung', f).textContent;
+  $('.aufloesung', f).hidden = false;
+});
 form.addEventListener('submit', ev => {
   ev.preventDefault();
   let punkte = 0;
@@ -55,12 +68,22 @@ form.addEventListener('submit', ev => {
     punkte += ok;
     f.classList.toggle('richtig', ok);
     f.classList.toggle('falsch', !ok);
+    const feedback = $('.quiz-feedback', f);
+    feedback.hidden = false;
+    feedback.textContent = ok
+      ? 'Richtig! ' + $('.aufloesung', f).textContent
+      : 'Richtige Antwort: ' + f.dataset.richtigeAntwort + '. ' + $('.aufloesung', f).textContent;
     $('.aufloesung', f).hidden = false;
   });
   $('#quiz-ergebnis').textContent = `${punkte} von ${fragen.length} richtig` + (punkte === fragen.length ? ' – super! 🌿' : '');
 });
 form.addEventListener('reset', () => {
-  $$('.frage', form).forEach(f => { f.classList.remove('richtig', 'falsch'); $('.aufloesung', f).hidden = true; });
+  $('.frage', form).forEach(f => {
+    f.classList.remove('richtig', 'falsch');
+    $('.aufloesung', f).hidden = true;
+    $('.quiz-feedback', f).hidden = true;
+    $('.quiz-feedback', f).textContent = '';
+  });
   $('#quiz-ergebnis').textContent = '';
 });
 
